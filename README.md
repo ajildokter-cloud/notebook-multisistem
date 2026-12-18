@@ -1,0 +1,7 @@
+# Notebook Hafalan Multisistem
+
+Web rangkuman Blok Multisistem: 15 bab dan 86 soal latihan, dalam satu file `index.html` (gambar sudah tertanam di dalamnya).
+
+Alamat web: https://ajildokter-cloud.github.io/notebook-multisistem/
+
+Untuk memperbarui, ganti file `index.html` dengan versi baru lalu commit. Web ter-update otomatis dalam 1 sampai 2 menit.
