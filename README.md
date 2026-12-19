@@ -1,6 +1,6 @@
 # Notebook Hafalan Multisistem
 
-Web rangkuman Blok Multisistem: 19 bab dan 114 soal latihan, dalam satu file `index.html` (gambar sudah tertanam di dalamnya).
+Web rangkuman Blok Multisistem: 19 bab dan 114 soal latihan + 332 soal arsip UAB, dalam satu file `index.html` (gambar sudah tertanam di dalamnya).
 
 Alamat web: https://ajildokter-cloud.github.io/notebook-multisistem/
 
