@@ -180,13 +180,14 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 .slh{font:700 26px/1.1 Caveat,cursive;color:var(--pen);margin:26px 0 0;padding-left:clamp(14px,3vw,30px)}
 
 .utaps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 0}
-.utap{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;border:2px solid #1f1b16;text-decoration:none;color:inherit;box-shadow:4px 4px 0 #1f1b16;transition:transform .15s}
+.utap{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;border:2px solid #1f1b16;text-decoration:none;color:#111 !important;box-shadow:4px 4px 0 #1f1b16;transition:transform .15s}
+.utap *{color:#111 !important}
 .utap:hover{transform:translate(-2px,-2px)}
 .utap.u1{background:#ffe1a8}.utap.u2{background:#cfe3ff}
 .utap .emo{font-size:30px;line-height:1}
-.utap small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.75}
+.utap small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:1;font-weight:700}
 .utap b{display:block;font-size:18px;margin:2px 0 4px}
-.utap span span{font-size:14px;opacity:.85}
+.utap span span{font-size:14px;opacity:1}
 @media (max-width:640px){.utaps{grid-template-columns:1fr}}
 </style>
 </head>
