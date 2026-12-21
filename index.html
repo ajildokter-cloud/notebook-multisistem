@@ -178,12 +178,22 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 .steps>li ul{padding-left:18px}
 @media print{.deep{break-inside:auto}}
 .slh{font:700 26px/1.1 Caveat,cursive;color:var(--pen);margin:26px 0 0;padding-left:clamp(14px,3vw,30px)}
+
+.utaps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 0}
+.utap{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;border:2px solid #1f1b16;text-decoration:none;color:inherit;box-shadow:4px 4px 0 #1f1b16;transition:transform .15s}
+.utap:hover{transform:translate(-2px,-2px)}
+.utap.u1{background:#ffe1a8}.utap.u2{background:#cfe3ff}
+.utap .emo{font-size:30px;line-height:1}
+.utap small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.75}
+.utap b{display:block;font-size:18px;margin:2px 0 4px}
+.utap span span{font-size:14px;opacity:.85}
+@media (max-width:640px){.utaps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="top band"><div class="wrap">
  <a href="#home" class="brand"><span>📒</span> Multisistem</a>
- <div class="tl"><a href="#home" data-v="home">🏠 Beranda</a><a href="#materi" data-v="materi">Materi</a><a href="#cpmk" data-v="cpmk">CPMK</a><a href="#soal" data-v="soal">Latihan soal</a><a href="#arsip" data-v="arsip">Soal arsip</a><a href="#kilat" data-v="kilat">Review kilat</a></div>
+ <div class="tl"><a href="#home" data-v="home">🏠 Beranda</a><a href="#materi" data-v="materi">Materi</a><a href="#utap1" data-v="utap1">UTAP 1</a><a href="#cpmk" data-v="cpmk">UTAP 2 · CPMK</a><a href="#soal" data-v="soal">Latihan soal</a><a href="#arsip" data-v="arsip">Soal arsip</a><a href="#kilat" data-v="kilat">Review kilat</a></div>
 </div></div>
 
 <div id="v-home">
@@ -207,6 +217,10 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
   <a class="choice c1" href="#materi"><span class="emo">📚</span><b>Rangkuman materi</b><span>19 bab bergambar, dari syok sampai TB ekstra paru. Tiap bab ada ringkasan cepat + penjelasan lengkap biar paham.</span><em id="hProg">0 dari 19 bab sudah hafal</em><i class="meter"><i id="hBar"></i></i></a>
   <a class="choice c2" href="#soal"><span class="emo">📝</span><b>Latihan soal</b><span>114 soal vignette ala UKMPPD. Pilih jawaban, pembahasan langsung muncul.</span><em>Bisa saring per topik dan ulangi yang salah</em></a>
    <a class="choice c3" href="#arsip"><span class="emo">🗂️</span><b>Soal arsip UAB</b><span id="arsipN">357 soal ingatan kakak tingkat dari UAB 2018, 2020, 2021, dan 2022, dipisah per tahun. Terpisah dari latihan soal buatan.</span><em>Kunci dicek ulang dengan materi, tiap opsi ada alasannya</em></a>
+ </div>
+ <div class="utaps">
+  <a class="utap u1" href="#utap1"><span class="emo">🩸</span><span><small>Ujian tahap 1</small><b>UTAP 1 · Skenario 1–3 + tugas baca</b><span>Muntah darah, intoksikasi alkohol-benzodiazepin, PGK stadium 5, Leishmania &amp; Trypanosoma (dr. Pangisti) + 48 soal</span></span></a>
+  <a class="utap u2" href="#cpmk"><span class="emo">🎯</span><span><small>Ujian tahap 2</small><b>UTAP 2 · Materi per CPMK</b><span>34 CPMK dibahas per indikator, untuk cek kesiapan ujian</span></span></a>
  </div>
  <div class="minis">
   <a class="mini" href="#cpmk"><span class="emo">🎯</span><b>Materi per CPMK</b><span>34 CPMK dibahas per indikator, untuk cek kesiapan ujian</span></a>
@@ -1962,9 +1976,453 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 </section>
 
 
+<!-- ===== UTAP 1 ===== -->
+<section class="ch" id="utap1" style="--c:#ffe1a8" data-t="UTAP 1">
+ <div class="head"><div><h2>UTAP 1: Skenario 1–3 + tugas baca</h2><small>Ujian tahap 1 Blok Multisistem · materi ringkas + latihan soal</small></div></div>
+ <div class="body">
+  <div class="full"><p>Ujian tahap 1 (UTAP 1) mencakup <b>tiga skenario PBL</b> dan <b>tugas baca dari dr. Pangisti</b> (Leishmania &amp; Trypanosoma). Ujian tahap 2 (UTAP 2) mengikuti <a href="#cpmk"><b>Materi per CPMK</b></a>. Bagian ini disusun dari wrap up skenario kelompok B3 dan slide dr. Pangisti, lalu diringkas supaya gampang dihafal.</p></div>
+  <div class="full"><div class="map">
+   <div><b><a href="#u1sk1">Skenario 1 · Muntah darah</a></b>Sirosis hati (hepatitis B), hipertensi porta, ruptur varises esofagus, perubahan hemodinamik perdarahan SCBA<br><span>Tutor: dr. Devi Nurfadila Fani</span></div>
+   <div><b><a href="#u1sk2">Skenario 2 · Penurunan kesadaran setelah pesta</a></b>Intoksikasi alkohol + benzodiazepin (Xanax), hipoglikemia, toleransi, rehabilitasi, pandangan Islam<br><span>Prof. dr. Qomariyah Sachrowardi</span></div>
+   <div><b><a href="#u1sk3">Skenario 3 · Penyakit ginjal kronik</a></b>PGK stadium 5 dengan edema paru, asidosis, hiperkalemia, anemia renal, hipertensi emergensi, intubasi<br><span>Wrap up kelompok B3</span></div>
+   <div><b><a href="#u1baca">Tugas baca · Leishmania &amp; Trypanosoma</a></b>Flagelata darah dan jaringan: stadium, vektor, tanda khas, diagnosis, terapi<br><span>dr. Pangisti Dwi Ananingsih</span></div>
+  </div></div>
+  <div class="sticky g full">
+   <h4>Cara pakai dalam 3 langkah</h4>
+   <div class="steps"><span>1 Baca kasus tiap skenario</span><span>2 Hafal kotak kuning &amp; tabel</span><span>3 Kerjakan <a href="#u1soal">48 soal UTAP 1</a></span><span>4 Ulangi yang salah</span></div>
+  </div>
+  <div class="sticky b full"><h4>Benang merah ketiga skenario</h4><p>Ketiganya pasien <b>gawat darurat dengan ancaman syok/gagal napas</b>, jadi selalu mulai dari <mark>ABCDE</mark>. Lalu cari penyebabnya: <b>SK1</b> perdarahan varises pada sirosis, <b>SK2</b> depresi SSP oleh dua zat GABA-ergik, <b>SK3</b> uremia dengan kelebihan cairan dan hiperkalemia. Soal ujian biasanya menanyakan: <i>interpretasi lab</i> → <i>mekanisme</i> → <i>tindakan pertama</i>.</p></div>
+  <div class="full"><p><a class="btn" href="#u1soal">📝 Langsung ke latihan soal UTAP 1 →</a></p></div>
+ </div>
+</section>
+
+<section class="ch" id="u1sk1" style="--c:#ffc2d4" data-t="UTAP 1 · Skenario 1: Muntah darah">
+ <div class="head"><div><h2>Skenario 1. Muntah darah</h2><span class="who">UTAP 1 · Sirosis, hipertensi porta, perdarahan SCBA</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
+ <div class="body">
+  <div class="full"><h3>Kasus</h3><p>Laki-laki <b>54 tahun</b>, muntah darah merah segar 3× sejak 2 jam, <b>BAB hitam</b> sejak 1 hari, lemas, pusing, keringat dingin. 6 bulan perut membesar, tungkai bengkak, nafsu makan dan BB turun. <b>Hepatitis B kronik</b> 10 tahun tanpa terapi teratur. TD <b>85/55</b>, nadi <b>124</b>, RR 26, SpO₂ 96%. Konjungtiva pucat, <b>sklera ikterik</b>, akral dingin, distensi abdomen, <b>shifting dullness +</b>, <b>spider nevi</b>, <b>splenomegali</b>, edema pitting bilateral. Hb <b>7,2</b>, trombosit <b>78.000</b>, albumin <b>2,4</b>, bilirubin total <b>3,8</b>, INR <b>1,8</b>.</p>
+  <p><b>Diagnosis kerja:</b> <mark>perdarahan SCBA akibat ruptur varises esofagus pada sirosis hati dekompensata e.c. hepatitis B kronik</mark>, dengan syok hemoragik.</p></div>
+  <div class="tbl full"><table class="stack"><thead><tr><th style="width:30%">Temuan</th><th>Artinya</th></tr></thead><tbody>
+   <tr><td>TD 85/55, nadi 124, akral dingin</td><td>Syok hemoragik. <b>Indeks syok</b> = nadi/sistolik = 124/85 ≈ <mark>1,5</mark> (&gt;1 = bermakna). Nadi 120–140 + TD turun ≈ <b>kelas III</b> (30–40%).</td></tr>
+   <tr><td>Hb 7,2</td><td>Anemia akibat perdarahan. Ingat Hb awal bisa <i>meremehkan</i> perdarahan akut.</td></tr>
+   <tr><td>Trombosit 78.000</td><td>Trombositopenia karena <b>hipersplenisme</b> (splenomegali kongestif) + produksi trombopoietin hati turun.</td></tr>
+   <tr><td>Albumin 2,4</td><td>Sintesis hati turun → tekanan onkotik turun → asites dan edema.</td></tr>
+   <tr><td>Bilirubin 3,8</td><td>Gangguan konjugasi/ekskresi → ikterus.</td></tr>
+   <tr><td>INR 1,8</td><td>Faktor pembekuan (II, V, VII, IX, X) dibuat di hati → INR memanjang.</td></tr>
+   <tr><td>Spider nevi</td><td><b>Hiperestrogenisme</b> (hati gagal memetabolisme estrogen). Sekelompok dengan eritema palmaris, ginekomastia, atrofi testis.</td></tr>
+  </tbody></table></div>
+  <div>
+   <h3>Sirosis hati</h3>
+   <ul>
+    <li><b>Definisi</b>: proses difus berupa <mark>fibrosis + nodul regeneratif</mark> yang mengubah arsitektur hati normal. Mikronodul &lt;3 mm, makronodul &gt;1 cm.</li>
+    <li><b>Etiologi</b>: hepatitis B/C, alkohol, MASH/NASH, autoimun, bilier, kardiak, Wilson, hemokromatosis, kriptogenik.</li>
+    <li><b>Kunci patofisiologi</b>: cedera hepatosit kronik → sel Kupffer lepas TNF, IL-1, ROS → <b>sel stelata (ruang Disse) aktif jadi miofibroblas</b> → kolagen tipe I &amp; III → fibrosis septa + <b>kapilarisasi sinusoid</b> (fenestra hilang) + shunt vaskular → resistensi naik → hipertensi porta.</li>
+    <li><b>Kompensata</b> sering tanpa gejala. <b>Dekompensata</b> = muncul asites, perdarahan varises, ensefalopati, atau ikterus.</li>
+   </ul>
+  </div>
+  <div class="sticky">
+   <h4>Stigmata sirosis: 3 mekanisme</h4>
+   <p><b>1. Gagal sintesis/detoks</b>: edema-asites (albumin), memar (faktor pembekuan), ikterus, asteriksis, fetor hepatikum.<br><b>2. Hiperestrogenisme</b>: spider nevi, eritema palmaris, ginekomastia, atrofi testis.<br><b>3. Hipertensi porta</b>: splenomegali, caput medusae, varises, asites.</p>
+  </div>
+  <div class="tbl full"><h3>Skor Child-Pugh (hafalkan: "BAPAE")</h3><table><thead><tr><th>Parameter</th><th>1</th><th>2</th><th>3</th><th>Pasien</th></tr></thead><tbody>
+   <tr><td><b>B</b>ilirubin (mg/dL)</td><td>&lt;2</td><td>2–3</td><td>&gt;3</td><td>3,8 → <b>3</b></td></tr>
+   <tr><td><b>A</b>lbumin (g/dL)</td><td>&gt;3,5</td><td>2,8–3,5</td><td>&lt;2,8</td><td>2,4 → <b>3</b></td></tr>
+   <tr><td><b>P</b>T/INR</td><td>&lt;1,7</td><td>1,7–2,3</td><td>&gt;2,3</td><td>1,8 → <b>2</b></td></tr>
+   <tr><td><b>A</b>sites</td><td>tidak ada</td><td>ringan</td><td>sedang–berat</td><td>jelas (shifting dullness) → <b>2–3</b></td></tr>
+   <tr><td><b>E</b>nsefalopati</td><td>tidak ada</td><td>I–II</td><td>III–IV</td><td>tidak ada → <b>1</b></td></tr>
+  </tbody></table><p>Total <b>11–12 = Child-Pugh C</b> (A 5–6, B 7–9, C 10–15). Skor <b>MELD</b> memakai bilirubin, INR, <b>kreatinin</b> (MELD-Na + natrium); MELD ≥15 atau dekompensata → evaluasi transplantasi. Kesintasan median: kompensata &gt;12 tahun, setelah dekompensasi ±2 tahun.</p></div>
+  <div>
+   <h3>Hipertensi porta</h3>
+   <ul>
+    <li>Tekanan porta normal 5–10 mmHg. <b>HVPG &gt;5</b> = hipertensi porta; <mark>≥10 = bermakna klinis</mark> (varises mulai terbentuk); <b>≥12</b> = varises bisa pecah.</li>
+    <li><b>Hukum Ohm</b>: ΔP = Q × R. Pada sirosis <b>R naik</b> (fibrosis, nodul, kontraksi sel stelata, NO intrahepatik turun) <b>dan Q naik</b> (vasodilatasi splanknik oleh NO, glukagon, prostasiklin → sirkulasi hiperdinamik).</li>
+    <li><b>Lokasi sumbatan</b>: prehepatik (trombosis v. porta/v. lienalis), intrahepatik presinusoid (skistosomiasis), <b>sinusoid (sirosis, tersering)</b>, postsinusoid (penyakit veno-oklusif), posthepatik (Budd-Chiari, gagal jantung kanan, perikarditis konstriktif).</li>
+   </ul>
+  </div>
+  <div class="sticky p">
+   <h4>4 kolateral portosistemik</h4>
+   <p><b>Esofagus</b>: v. gastrika sinistra (koronaria) → v. azigos = <mark>varises esofagus</mark><br><b>Umbilikus</b>: v. paraumbilikal → v. epigastrika = caput medusae<br><b>Rektum</b>: v. rektalis superior → media/inferior = hemoroid<br><b>Retroperitoneum</b>: splenorenal</p>
+  </div>
+  <div class="full why"><b>💡 Kenapa varises pecah?</b> Hukum Laplace: tegangan dinding T = (P varises − P lumen) × r / w. Varises <b>besar</b> (r besar), <b>dinding tipis</b> (w kecil, terlihat sebagai <i>red wale sign</i>), dan tekanan tinggi (HVPG ≥12, Child B/C) → paling mudah pecah. Perdarahannya masif karena sistemnya bertekanan tinggi dan diperberat trombositopenia + koagulopati. Darah di usus = beban protein → amonia → bisa memicu <b>ensefalopati</b>.</div>
+  <div class="full"><h3>Hemodinamik perdarahan SCBA</h3><p>Perdarahan → volume intravaskular dan aliran balik vena turun → curah jantung turun → <b>baroreseptor</b> memicu simpatis: takikardi, vasokonstriksi selektif kulit, otot, splanknik, ginjal (akral dingin, urin turun) agar otak dan jantung tetap mendapat darah. Itu sebabnya pasien kelas III masih bisa compos mentis. Bila berlanjut, DO₂ (= CO × kandungan O₂) jatuh di bawah kebutuhan → <b>metabolisme anaerob → laktat → asidosis</b> → syok dekompensata. Hematemesis = sumber di atas ligamen Treitz; <b>melena</b> = darah yang tercerna (perlu ±50–100 mL darah, warna hitam karena hematin).</p></div>
+  <div class="sticky g full">
+   <h4>Tata laksana perdarahan varises: urut seperti di IGD</h4>
+   <div class="steps"><span>1 ABC, intubasi bila hematemesis masif/kesadaran turun</span><span>2 Dua jalur IV besar, kristaloid, sampel lab + <b>cross-match</b></span><span>3 Vasoaktif <b>segera</b> (terlipresin/oktreotid/somatostatin) 2–5 hari</span><span>4 Antibiotik profilaksis <b>seftriakson 1 g/24 jam</b> 5–7 hari</span><span>5 Transfusi PRC <b>restriktif Hb ≤7</b> (target 7–9)</span><span>6 <b>EGD + ligasi (EVL/EBL) ≤12 jam</b></span><span>7 Laktulosa (cegah ensefalopati), PPI singkat pasca-ligasi</span></div>
+   <p>Dosis: oktreotid bolus 50 mcg → 50 mcg/jam; somatostatin 250 mcg → 250–500 mcg/jam; terlipresin 2 mg/4 jam (48 jam) → 1 mg/4 jam. Vitamin K 10 mg/hari 3 hari untuk koreksi; <b>FFP rutin tidak dianjurkan</b>. Trombosit diberikan bila perdarahan berat dengan trombosit &lt;50.000. Gagal kontrol → balon tamponade (Sengstaken-Blakemore) sebagai jembatan ke TIPS.</p>
+  </div>
+  <div class="tbl full"><h3>Setelah stabil: terapi jangka panjang</h3><table class="stack"><thead><tr><th style="width:30%">Masalah</th><th>Terapi</th></tr></thead><tbody>
+   <tr><td>Cegah perdarahan ulang (profilaksis sekunder)</td><td><b>NSBB</b> (propranolol 20–40 mg 2×, nadolol, atau karvedilol 6,25 mg) <b>+ EBL serial</b>. Target nadi 55–60, sistolik &gt;90.</td></tr>
+   <tr><td>Etiologi hepatitis B</td><td>Antivirus analog nukleos(t)ida resistensi rendah: <b>entekavir</b> atau <b>tenofovir</b>.</td></tr>
+   <tr><td>Asites + edema</td><td>Diet garam 5–6 g/hari. <b>Spironolakton 100 + furosemid 40</b> (rasio 100:40, maks 400:160). Target turun BB ≤1 kg/hari bila ada edema (0,5 kg tanpa edema).</td></tr>
+   <tr><td>Asites tegang/refrakter</td><td><b>Parasentesis volume besar</b>; bila &gt;5 L beri <b>albumin 6–8 g per liter</b> yang dikeluarkan (cegah disfungsi sirkulasi). Refrakter berulang → TIPS. Definitif: transplantasi hati.</td></tr>
+   <tr><td>Nutrisi</td><td>Energi 35 kkal/kg, <b>protein 1,2–1,5 g/kg</b> (tidak dibatasi, bahkan pada ensefalopati), makan kecil 3–5×/hari, jangan puasa &gt;6 jam, <i>late evening snack</i>, BCAA bila target tak tercapai.</td></tr>
+   <tr><td>Hindari</td><td>Alkohol, <b>OAINS</b> (retensi Na, perdarahan, sindrom hepatorenal), benzodiazepin, herbal.</td></tr>
+   <tr><td>Surveilans</td><td>USG ± AFP/PIVKA-II tiap <b>6 bulan</b> untuk karsinoma hepatoseluler. Vaksin hepatitis A, influenza, pneumokokus.</td></tr>
+  </tbody></table></div>
+  <div class="more full"><h3>Tambahan biar lengkap</h3><ul><li>Pemeriksaan penunjang: DPL, AST/ALT (rasio AST/ALT &gt;1 pada sirosis), albumin, bilirubin, PT/INR, ureum-kreatinin, elektrolit, HBsAg/HBV DNA, golongan darah + cross-match, USG abdomen (hati nodular, splenomegali, asites, Doppler porta), <b>EGD</b> (standar varises), elastografi (F4 = sirosis), biopsi = baku emas.</li><li>Skor non-invasif: <b>APRI &gt;1,5</b> mengarah sirosis; <b>FIB-4 &lt;1,45</b> menyingkirkan, <b>&gt;3,25</b> mengarah fibrosis lanjut.</li><li>Komplikasi sirosis: perdarahan varises, asites, SBP, sindrom hepatorenal, ensefalopati, KHS, sarkopenia, AKI.</li><li>Rujuk ke FKRTL setelah stabilisasi bila: syok/nadi ≥100 &amp; sistolik &lt;100, hematemesis masif, curiga varises/sirosis dekompensata, Glasgow-Blatchford ≥6, Hb &lt;7–8, transfusi berulang.</li><li>Bab terkait di notebook: <a href="#gi">Bab 8 GI &amp; toksikologi</a> dan <a href="#syok">Bab 1 Syok</a>.</li></ul></div>
+ </div>
+</section>
+
+<section class="ch" id="u1sk2" style="--c:#d8f5a2" data-t="UTAP 1 · Skenario 2: Alkohol + benzodiazepin">
+ <div class="head"><div><h2>Skenario 2. Penurunan kesadaran setelah pesta</h2><span class="who">UTAP 1 · Intoksikasi alkohol + benzodiazepin</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
+ <div class="body">
+  <div class="full"><h3>Kasus</h3><p>Laki-laki <b>24 tahun</b>, penurunan kesadaran 1 jam setelah pesta: minum alkohol banyak + beberapa pil <b>Xanax (alprazolam)</b>. Sebelumnya bicara cadel, jalan sempoyongan, muntah, lalu sulit dibangunkan. GCS <b>E2V3M5 = 10</b>, TD <b>95/60</b>, nadi 108, <b>RR 10</b>, suhu <b>35,8 °C</b>, SpO₂ <b>91%</b>, bau alkohol, pupil refleks cahaya +/+, tanpa lateralisasi. GDS <b>52 mg/dL</b>, Na 140, K 3,6, <b>etanol 210 mg/dL</b>, urin <b>benzodiazepin +</b>.</p>
+  <p><b>Diagnosis:</b> <mark>intoksikasi campuran alkohol + benzodiazepin dengan depresi SSP dan napas, hipoglikemia, hipotermia</mark>.</p></div>
+  <div class="tbl full"><table class="stack"><thead><tr><th style="width:30%">Temuan</th><th>Mekanisme</th></tr></thead><tbody>
+   <tr><td>RR 10, SpO₂ 91%</td><td>Depresi pusat napas medula oleh <b>dua zat GABA-ergik</b> sekaligus → hipoventilasi.</td></tr>
+   <tr><td>GDS 52</td><td>Metabolisme etanol (ADH, ALDH) menaikkan <b>rasio NADH/NAD⁺</b> → piruvat diubah ke laktat, oksaloasetat ke malat → <b>glukoneogenesis terhambat</b>. Diperberat puasa/muntah.</td></tr>
+   <tr><td>Suhu 35,8</td><td>Vasodilatasi kulit oleh alkohol + gangguan termoregulasi hipotalamus.</td></tr>
+   <tr><td>TD 95/60, nadi 108</td><td>Vasodilatasi + dehidrasi (alkohol menghambat ADH → diuresis) + muntah.</td></tr>
+   <tr><td>Cadel, sempoyongan, nistagmus</td><td>Depresi <b>serebelum</b>. Depresi berjalan dari atas ke bawah: korteks (disinhibisi) → serebelum (ataksia) → batang otak (napas, koma).</td></tr>
+   <tr><td>Pupil reaktif, tanpa lateralisasi</td><td>Kurang mendukung opioid (pupil pinpoint) dan lesi struktural, tapi CT kepala tetap bila kesadaran tidak sesuai kadar atau ada trauma.</td></tr>
+  </tbody></table></div>
+  <div>
+   <h3>Farmakologi singkat</h3>
+   <ul>
+    <li><b>Etanol</b>: diserap cepat (puncak 10–60 menit), &gt;90% dimetabolisme di hati: etanol →(ADH)→ asetaldehida →(ALDH2)→ asetat. <b>CYP2E1</b> berperan pada kadar tinggi dan diinduksi pada peminum kronik. Eliminasi mendekati <b>kinetika orde nol</b>.</li>
+    <li>Efek: <b>potensiasi GABA-A</b> + <b>hambat NMDA</b> (blackout) + dopamin/opioid endogen (euforia).</li>
+    <li><b>Benzodiazepin</b>: modulator alosterik GABA-A, menaikkan <mark>frekuensi</mark> pembukaan kanal Cl⁻ (barbiturat: <mark>durasi</mark>). Ada efek langit-langit, jadi overdosis tunggal jarang fatal.</li>
+    <li>Kombinasi keduanya = depresi SSP dan napas <b>aditif/sinergis</b>. Alkohol akut juga memperlambat metabolisme benzodiazepin.</li>
+   </ul>
+  </div>
+  <div class="sticky">
+   <h4>Kadar alkohol (BAC) dan gejala</h4>
+   <p><b>20–50</b>: tenang, sedasi ringan<br><b>50–100</b>: euforia, disinhibisi<br><b>100–200</b>: sempoyongan, cadel, nistagmus<br><b>200–500</b>: <mark>amnesia, muntah, hipotermia, depresi napas, koma</mark> ← pasien (210)<br><b>&gt;500</b>: fatal</p>
+  </div>
+  <div class="sticky g full">
+   <h4>Tata laksana awal</h4>
+   <div class="steps"><span>1 Airway: posisi miring, suction, O₂; intubasi bila GCS ≤8/apnea</span><span>2 <b>Cek gula darah</b> segera</span><span>3 <b>Tiamin 100 mg IV</b> sebelum/bersama glukosa</span><span>4 <b>Dekstrosa IV</b> untuk GDS 52</span><span>5 Cairan IV untuk hipotensi</span><span>6 Hangatkan, observasi sampai sadar</span></div>
+   <p>Tiamin dulu karena glukosa tanpa tiamin bisa mencetuskan <b>ensefalopati Wernicke</b> (oftalmoplegia, ataksia, konfusi). <b>Tidak ada antidot</b> untuk alkohol. <b>Arang aktif tidak bermanfaat</b> (alkohol cepat diserap, risiko aspirasi). Hemodialisis hanya bila sangat berat (BAC &gt;500 dengan instabilitas) atau curiga metanol/etilen glikol.</p>
+  </div>
+  <div class="full why"><b>💡 Flumazenil: kenapa tidak rutin?</b> Flumazenil adalah antagonis kompetitif reseptor benzodiazepin. Pada pengguna kronik (dan pasien ini punya riwayat obat-obatan), flumazenil dapat mencetuskan <b>putus zat akut dan kejang</b>, plus aritmia. Efeknya hanya ±1 jam sehingga sedasi bisa kambuh. Cadangkan untuk pasien non-habituasi (misal anak tertelan tidak sengaja, setelah sedasi prosedural). Terapi utama tetap <b>suportif</b>.</div>
+  <div class="tbl full"><h3>Diagnosis banding penurunan kesadaran</h3><table class="stack"><thead><tr><th style="width:30%">Diagnosis banding</th><th>Pembeda</th></tr></thead><tbody>
+   <tr><td>Intoksikasi opioid</td><td><b>Pupil pinpoint</b>, depresi napas berat, respons terhadap <b>nalokson</b></td></tr>
+   <tr><td>Hipoglikemia</td><td>Gula darah rendah, membaik dengan dekstrosa (selalu cek!)</td></tr>
+   <tr><td>Cedera kepala/perdarahan intrakranial</td><td>Tanda trauma, defisit fokal, CT kepala</td></tr>
+   <tr><td>Metanol/etilen glikol</td><td>Asidosis metabolik dengan <b>anion gap dan osmolal gap tinggi</b>, gangguan penglihatan</td></tr>
+   <tr><td>Ensefalopati Wernicke</td><td>Trias oftalmoplegia, ataksia, konfusi</td></tr>
+   <tr><td>Ensefalopati hepatik/uremik</td><td>Riwayat sirosis/PGK, amonia/ureum tinggi, asteriksis</td></tr>
+  </tbody></table></div>
+  <div>
+   <h3>Toleransi, ketergantungan, putus zat</h3>
+   <ul>
+    <li>Kronik: reseptor GABA turun, NMDA naik → <b>toleransi</b>; saat berhenti terjadi hipereksitabilitas.</li>
+    <li><b>Toleransi silang</b> alkohol ↔ benzodiazepin, dasar pemakaian benzodiazepin kerja panjang (diazepam, klordiazepoksid) untuk terapi putus alkohol.</li>
+    <li>Putus alkohol: tremor 6–12 jam, <b>kejang 6–48 jam</b>, halusinosis 12–24 jam, <mark>delirium tremens 48–72 jam</mark> (mortalitas 1–10%).</li>
+    <li>Putus benzodiazepin: tidak dihentikan mendadak, tapering bertahap. Terberat pada obat kerja pendek (alprazolam, lorazepam, triazolam).</li>
+    <li>Skrining: <b>AUDIT</b>, <b>CAGE</b>. Kode PPDGJ III: F10.0 (alkohol), F13.0 (sedatif-hipnotik).</li>
+   </ul>
+  </div>
+  <div class="sticky p">
+   <h4>Rehabilitasi &amp; cegah kambuh</h4>
+   <p><b>UU 35/2009 Pasal 54</b>: pecandu wajib rehabilitasi <b>medis</b> dan <b>sosial</b>; lapor ke IPWL (Institusi Penerima Wajib Lapor).<br>Tahap: detoksifikasi → rehabilitasi sosial (therapeutic community, konseling, CBT, pembinaan agama) → pascarehabilitasi.<br>Model <b>Marlatt-Gordon</b>: kenali situasi berisiko tinggi, latih koping, <i>abstinence violation effect</i>, gaya hidup seimbang.</p>
+  </div>
+  <div class="tbl full"><h3>Pandangan Islam</h3><table class="stack"><tbody>
+   <tr><td style="width:30%"><b>Al-Qur'an</b></td><td>Pengharaman bertahap: An-Nahl 67 → Al-Baqarah 219 (dosa lebih besar dari manfaat) → An-Nisa 43 (jangan salat saat mabuk) → <b>Al-Maidah 90–91</b> (khamr perbuatan setan, jauhi).</td></tr>
+   <tr><td><b>Hadis</b></td><td>"<mark>Setiap yang memabukkan adalah khamr, dan setiap khamr haram</mark>" (HR Muslim, Ibnu Umar). Dasar <b>qiyas</b>: hukum ikut sifat memabukkan (<i>iskar</i>), sehingga narkoba dan penyalahgunaan obat termasuk.</td></tr>
+   <tr><td><b>Fatwa MUI</b></td><td>Narkoba haram sejak 1976; Fatwa No. 53/2014: penyalahgunaan di luar kepentingan kesehatan haram. Benzodiazepin yang diresepkan untuk indikasi benar <b>tidak</b> haram.</td></tr>
+   <tr><td><b>Maqashid syariah</b></td><td>Melindungi agama, <b>jiwa (hifz al-nafs)</b>, <b>akal (hifz al-'aql)</b>, keturunan, harta. Kaidah: <i>la dharar wa la dhirar</i>.</td></tr>
+  </tbody></table></div>
+  <div class="more full"><h3>Tambahan biar lengkap</h3><ul><li>Penunjang: gula darah kapiler (wajib), kadar etanol, elektrolit, AGD, anion &amp; osmolal gap, skrining urin, kadar parasetamol/salisilat, EKG, CT kepala bila ada trauma.</li><li>Skrining benzodiazepin urin punya keterbatasan: hasil positif hanya menandakan paparan, bukan penyebab, dan beberapa benzodiazepin bisa tidak terdeteksi.</li><li>Komplikasi akut: aspirasi, henti napas, hipoglikemia, hipotermia, rabdomiolisis, Mallory-Weiss, trauma. Kronik alkohol: sirosis (hubungkan ke Skenario 1!), pankreatitis, kardiomiopati, Wernicke-Korsakoff.</li><li>Varian ALDH2*2 (Asia Timur): asetaldehida menumpuk → wajah merah, mual.</li><li>Bab terkait: <a href="#gi">Bab 8 GI &amp; toksikologi</a>, <a href="#emergensi">Bab 14 Prinsip emergensi</a>.</li></ul></div>
+ </div>
+</section>
+
+<section class="ch" id="u1sk3" style="--c:#cfe3ff" data-t="UTAP 1 · Skenario 3: PGK stadium 5">
+ <div class="head"><div><h2>Skenario 3. Penyakit ginjal kronik</h2><span class="who">UTAP 1 · PGK stadium 5 + intubasi</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
+ <div class="body">
+  <div class="full"><h3>Kasus</h3><p>Laki-laki <b>40 tahun</b>, sesak 2 hari, <b>hipertensi 5 tahun tidak berobat teratur</b>. GCS <b>8 (E1M5V2)</b>, TD <b>190/110</b>, nadi 116, <b>RR 39</b>, SpO₂ 90%. Konjungtiva anemis, <b>ronki basal</b>, edema tungkai. Hb <b>7,1</b>, leukosit 17.870, ureum <b>234</b>, kreatinin <b>20,27</b>, eLFG <b>2,6</b>, Na 129, <b>K 6,5</b>. AGD pH <b>6,99</b>, pCO₂ 40, HCO₃ <b>10,8</b>. O₂ nasal 15 L/menit tidak membaik → <b>intubasi</b>, rencana <b>hemodialisis</b>.</p>
+  <p><b>Masalah:</b> <mark>PGK stadium 5 dengan edema paru, asidosis metabolik, anemia renal, gagal napas, pneumonia, hiperkalemia, hipertensi emergensi</mark>.</p></div>
+  <div class="sticky b full"><h4>Baca AGD-nya: bukan asidosis metabolik murni</h4><p>pH 6,99 + HCO₃ 10,8 = <b>asidosis metabolik</b>. Kompensasi yang diharapkan (rumus Winter): pCO₂ = 1,5 × 10,8 + 8 = <b>24 ± 2</b>. pCO₂ pasien <b>40</b>, jauh lebih tinggi → paru <b>gagal mengompensasi</b> = ada <mark>asidosis respiratorik</mark> juga (campuran). Inilah alasan objektif pasien perlu intubasi selain GCS 8.</p></div>
+  <div>
+   <h3>Definisi &amp; klasifikasi</h3>
+   <ul>
+    <li><b>PGK</b>: kelainan struktur atau fungsi ginjal <mark>≥3 bulan</mark>, dengan LFG &lt;60 atau tanda kerusakan (albuminuria, hematuria, kelainan pencitraan/biopsi).</li>
+    <li><b>Kategori LFG</b>: G1 ≥90 · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · <b>G5 &lt;15</b> (pasien 2,6).</li>
+    <li><b>Albuminuria (uACR)</b>: A1 &lt;30 · A2 30–300 · A3 &gt;300 mg/g. Dipstik tidak lagi direkomendasikan.</li>
+    <li>Fokus per derajat: G1 terapi dasar &amp; risiko KV · G2 hambat progresi · G3 komplikasi · G4 persiapan terapi pengganti · G5 <b>terapi pengganti ginjal</b>.</li>
+    <li><b>Etiologi</b> tersering: diabetes (30–50%), lalu <b>hipertensi</b> (±27%), glomerulonefritis, tubulointerstisial, kistik.</li>
+   </ul>
+  </div>
+  <div class="sticky">
+   <h4>Progresi PGK, apa pun penyebabnya</h4>
+   <p>Nefron berkurang → nefron sisa <b>hiperfiltrasi &amp; hipertrofi</b> (dimediasi RAS intrarenal) → tekanan intraglomerulus tinggi → kerusakan podosit, proteinuria → <b>glomerulosklerosis</b> → nefron hilang lagi. Lingkaran setan inilah alasan <b>ACEi/ARB</b> dan <b>SGLT2i</b> melindungi ginjal.</p>
+  </div>
+  <div class="tbl full"><h3>PGK dan organ lain</h3><table class="stack"><thead><tr><th style="width:24%">Komplikasi</th><th>Mekanisme</th></tr></thead><tbody>
+   <tr><td><b>Anemia renal</b> (Hb 7,1)</td><td>Fibrosis interstisial → produksi <b>eritropoietin</b> turun; toksin uremik (urea, guanidin, indoxyl sulfat) memperpendek umur eritrosit; defisiensi besi.</td></tr>
+   <tr><td><b>Edema paru</b> (ronki)</td><td>Retensi Na dan air → volume intravaskular naik → tekanan hidrostatik kapiler paru naik; ditambah hipertensi + disfungsi ventrikel kiri dan aktivasi RAAS/simpatis.</td></tr>
+   <tr><td><b>Hipertensi</b></td><td>Dua arah: hipertensi merusak glomerulus (barotrauma, RAS, stres oksidatif → glomerulosklerosis + fibrosis tubulointerstisial); ginjal rusak memicu renin → angiotensin II (vasokonstriksi + aldosteron) dan umpan balik renin hilang.</td></tr>
+   <tr><td><b>Asidosis metabolik</b></td><td>Ginjal gagal mengekskresi H⁺ dan meregenerasi HCO₃⁻.</td></tr>
+   <tr><td><b>Hiperkalemia</b> (6,5)</td><td>Ekskresi K turun, diperberat asidosis (K keluar dari sel).</td></tr>
+   <tr><td><b>Ensefalopati uremikum</b> (GCS 8)</td><td>Toksin uremik menumpuk di otak.</td></tr>
+   <tr><td><b>Hiponatremia</b> (129)</td><td>Retensi air bebas (dilusional).</td></tr>
+   <tr><td>Mineral-tulang</td><td>Retensi fosfat, vitamin D aktif turun, PTH naik → osteodistrofi; pengikat fosfat (CaCO₃, sevelamer), kalsitriol.</td></tr>
+  </tbody></table></div>
+  <div class="sticky g full">
+   <h4>Hiperkalemia berat: "C BIG K Drop"</h4>
+   <div class="steps"><span><b>C</b>alcium glukonat 10% IV: stabilkan membran jantung (bukan menurunkan K)</span><span><b>B</b>ikarbonat bila asidosis berat · <b>B</b>eta-2 agonis (salbutamol)</span><span><b>I</b>nsulin + <b>G</b>lukosa: geser K ke dalam sel</span><span><b>K</b>ayexalate/patiromer/SZC: ikat K di usus</span><span><b>D</b>iuretik / <b>D</b>ialisis: buang K</span></div>
+  </div>
+  <div>
+   <h3>Indikasi hemodialisis segera: AEIOU</h3>
+   <ul>
+    <li><b>A</b>cidosis: asidosis metabolik berat refrakter (pasien pH 6,99)</li>
+    <li><b>E</b>lectrolyte: hiperkalemia refrakter (K 6,5)</li>
+    <li><b>I</b>ntoxication: zat yang bisa didialisis</li>
+    <li><b>O</b>verload: edema paru refrakter diuretik (ronki, sesak)</li>
+    <li><b>U</b>remia: ensefalopati (GCS 8), perikarditis uremik</li>
+   </ul>
+   <p>Pasien memenuhi <b>4 dari 5</b>, jadi HD tidak bisa ditunda. Jangka panjang: HD teratur, <b>CAPD</b>, atau <b>transplantasi ginjal</b> (pilihan terbaik bila memenuhi syarat; perlu imunosupresan seumur hidup).</p>
+  </div>
+  <div class="sticky p">
+   <h4>Hipertensi emergensi</h4>
+   <p>TD <b>&gt;180/120 + kerusakan organ target</b> (di sini: edema paru, ensefalopati). Pakai obat <b>IV titrasi</b> (nitrogliserin bila edema paru, nikardipin, labetalol).<br>Target: turunkan MAP <mark>maksimal 25% dalam 1 jam pertama</mark>, lalu 160/100–110 dalam 2–6 jam berikutnya, normal dalam 24–48 jam. Lihat <a href="#ht">Bab 3 Krisis hipertensi</a>.</p>
+  </div>
+  <div class="tbl full"><h3>Intubasi pada PGK dengan ancaman gagal napas</h3><table class="stack"><thead><tr><th style="width:24%">Langkah</th><th>Isi yang sering ditanya</th></tr></thead><tbody>
+   <tr><td><b>Indikasi absolut</b></td><td><b>GCS &lt;8</b> (dalam praktik ≤8), tidak mampu melindungi jalan napas (trauma wajah berat, luka bakar inhalasi, hematoma, perdarahan oral), <b>gagal oksigenasi/ventilasi</b>. Relatif: diperkirakan memburuk cepat.</td></tr>
+   <tr><td><b>Kontraindikasi</b></td><td>Tidak ada yang absolut bila nyawa terancam. Orotrakeal relatif: trauma maksilofasial berat, trismus, obstruksi, fraktur laring, cedera servikal (teknik khusus). Nasotrakeal: <b>fraktur basis kranii</b>, fraktur midface, koagulopati.</td></tr>
+   <tr><td><b>Evaluasi: LEMON</b></td><td><b>L</b>ook externally · <b>E</b>valuate <b>3-3-2</b> (buka mulut 3 jari, hioid–dagu 3 jari, tiroid–dasar mulut 2 jari) · <b>M</b>allampati (III–IV sulit) · <b>O</b>bstruksi/obesitas · <b>N</b>eck mobility</td></tr>
+   <tr><td><b>Preoksigenasi &amp; posisi</b></td><td>O₂ aliran tinggi untuk memperpanjang <i>safe apnea time</i>. <b>Sniffing position</b>: meatus akustikus eksternus sejajar sternal notch (sumbu oral, faring, laring segaris).</td></tr>
+   <tr><td><b>RSI pada PGK</b></td><td>Induksi: etomidat (stabil hemodinamik), ketamin, propofol (hati-hati hipotensi). Pelumpuh otot: <mark>hindari suksinilkolin</mark> karena menaikkan K (pasien K 6,5); pakai <b>rokuronium 0,6–1,2 mg/kg</b>.</td></tr>
+   <tr><td><b>Laringoskopi</b></td><td>Pegang laringoskop tangan kiri, masuk dari sudut kanan, geser lidah ke kiri; bilah Macintosh di <b>valekula</b>, angkat searah gagang (jangan mencongkel gigi).</td></tr>
+   <tr><td><b>Konfirmasi</b></td><td>Cuff 20–30 cmH₂O. Konfirmasi utama: <mark>kapnografi gelombang EtCO₂</mark>, lalu auskultasi simetris + tidak ada gurgling di epigastrium; foto toraks (ujung ETT di atas karina). ETT pria dewasa 7,5–8,0.</td></tr>
+  </tbody></table></div>
+  <div class="more full"><h3>Tambahan biar lengkap</h3><ul><li>Tata laksana konservatif PGK: ACEi/ARB bila albuminuria (pantau K dan kreatinin), SGLT2i, kontrol gula (metformin boleh bila eGFR ≥30), furosemid untuk overload, besi + <b>ESA</b> (epoetin, darbepoetin) untuk anemia, natrium bikarbonat oral, statin.</li><li>Diet: protein <b>0,8 g/kg/hari</b> pada G3–G5 belum dialisis (lebih tinggi bila sudah dialisis), natrium &lt;2 g/hari (garam 5 g), batasi K dan fosfat sesuai lab, hindari OAINS dan herbal.</li><li>Membedakan PGK dari AKI: rekam medis lama, <b>ginjal kecil (&lt;9 cm)</b>/ekogenik di USG, anemia, gangguan mineral-tulang. Ukuran ginjal normal 10–12 cm.</li><li>Leukosit 17.870 + ronki → pikirkan <b>pneumonia</b> yang ikut memperberat gagal napas.</li><li>Bab terkait: <a href="#aki">Bab 5 AKI</a>, <a href="#elektrolit">Bab 7 Elektrolit</a>, <a href="#ht">Bab 3 Krisis hipertensi</a>, <a href="#emergensi">Bab 14 Prinsip emergensi</a>.</li></ul></div>
+ </div>
+</section>
+
+<section class="ch" id="u1baca" style="--c:#bff0dc" data-t="UTAP 1 · Tugas baca: Leishmania &amp; Trypanosoma">
+ <div class="head"><div><h2>Tugas baca: Leishmania &amp; Trypanosoma</h2><span class="who">UTAP 1 · Parasitologi · dr. Pangisti Dwi Ananingsih</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
+ <div class="body">
+  <div class="full"><p>Ringkasan khusus tugas baca dr. Pangisti. Versi lengkap dengan gambar slide ada di <a href="#parasit"><b>Bab 10</b></a> (bagian Leishmania-Trypanosoma) dan <a href="#cp14"><b>CPMK 14</b></a>.</p></div>
+  <div>
+   <h3>Dasar: famili Trypanosomatidae</h3>
+   <ul>
+    <li>Flagelata <b>darah dan jaringan</b> dengan 4 stadium:</li>
+    <li><b>Amastigot</b>: bulat, tanpa flagel bebas, <mark>di dalam sel makrofag manusia</mark> (= badan Leishman-Donovan pada Leishmania).</li>
+    <li><b>Promastigot</b>: berflagel di depan; <mark>bentuk infektif Leishmania</mark> di lalat pasir.</li>
+    <li><b>Epimastigot</b>: berkembang biak di serangga.</li>
+    <li><b>Tripomastigot</b>: bentuk di darah; <mark>infektif pada Trypanosoma</mark>.</li>
+    <li><b>Cara infeksi</b>: Leishmania dan <i>T. brucei</i> lewat gigitan (<b>anterior/inokulatif</b>). <i>T. cruzi</i> lewat <b>tinja</b> kutu triatoma yang masuk luka/konjungtiva (<b>posterior/kontaminatif</b>).</li>
+   </ul>
+  </div>
+  <div class="sticky">
+   <h4>Jembatan keledai vektor</h4>
+   <p><b>Leishmania</b> → <b>lalat pasir</b> (<i>Phlebotomus</i>, <i>Lutzomyia</i>)<br><b>T. brucei</b> (Afrika, sleeping sickness) → <b>lalat tsetse</b> (<i>Glossina</i>)<br><b>T. cruzi</b> (Amerika, Chagas) → <b>kutu triatoma</b> ("kissing bug", dari tinjanya)</p>
+  </div>
+  <div class="tbl full"><h3>Tabel pembeda (paling sering keluar)</h3><table class="stack"><thead><tr><th style="width:22%">Parasit</th><th>Penyakit &amp; tanda khas</th><th style="width:24%">Diagnosis</th></tr></thead><tbody>
+   <tr><td><i>L. donovani</i></td><td><b>Kala-azar</b> (viseral): demam irregular lalu intermiten, <mark>splenomegali masif</mark>, hepatomegali, pansitopenia, kulit menghitam, kakeksia; bisa diikuti <i>post kala-azar dermal leishmanoid</i>. Reservoir anjing.</td><td>Amastigot di aspirat <b>limpa</b>/sumsum tulang/hati/kelenjar</td></tr>
+   <tr><td><i>L. tropica</i> (major)</td><td><b>Oriental sore</b> (kulit): makula → papul → <b>ulkus tepi meninggi</b> di tempat gigitan, sembuh sendiri dengan parut. Tipe kering/urban dan basah/rural.</td><td>Kerokan/biopsi <b>tepi ulkus</b></td></tr>
+   <tr><td><i>L. braziliensis</i></td><td><b>Espundia</b> (mukokutan): merusak tulang rawan hidung, palatum, telinga. Juga tipe uta dan ulkus Meksiko (telinga).</td><td>Biopsi lesi, biakan</td></tr>
+   <tr><td><i>T. b. gambiense / rhodesiense</i></td><td><b>Sleeping sickness</b>: chancre di tempat gigitan → stadium hematolimfatik dengan <mark>tanda Winterbottom</mark> (KGB servikal posterior) → stadium SSP: gangguan tidur, koma. Rhodesiense lebih akut.</td><td>Tripomastigot di darah, aspirat KGB, LCS</td></tr>
+   <tr><td><i>T. cruzi</i></td><td><b>Chagas</b>: akut <mark>tanda Romaña</mark> (edema kelopak mata unilateral) atau chagoma. Kronik: <b>kardiomiopati</b>, <b>megaesofagus</b>, <b>megakolon</b>.</td><td>Hapusan darah (akut), serologi/PCR (kronik), xenodiagnosis</td></tr>
+  </tbody></table></div>
+  <div class="sticky g full">
+   <h4>Diagnosis &amp; terapi</h4>
+   <p><b>Diagnosis umum</b>: temukan parasit di sediaan (Giemsa), biakan medium <mark>NNN</mark> (Novy-MacNeal-Nicolle), serologi (aglutinasi langsung, ELISA, Western blot), PCR.<br><b>Terapi</b>: Leishmaniasis → antimon pentavalen, <b>amfoterisin B liposomal</b> (pilihan kala-azar), miltefosin. Chagas → <b>benznidazol</b>, nifurtimox. Sleeping sickness → pentamidin/suramin (stadium awal), <b>melarsoprol/eflornitin</b> (stadium SSP).</p>
+  </div>
+  <div class="full why"><b>💡 Kenapa tanda Romaña muncul di mata?</b> Kutu triatoma menggigit di wajah saat orang tidur lalu buang tinja di dekat gigitan. Orang menggaruk dan menggosok mata sehingga tinja berisi tripomastigot masuk ke <b>konjungtiva</b>. Itu sebabnya edema kelopak mata satu sisi menjadi tanda Chagas akut.</div>
+ </div>
+</section>
+
+<section class="ch" id="u1soal" style="--c:#ffd6c9" data-t="UTAP 1 · Latihan soal">
+ <div class="head"><div><h2>Latihan soal UTAP 1</h2><small>48 soal vignette: Skenario 1, 2, 3 dan tugas baca dr. Pangisti</small></div></div>
+ <div class="body">
+  <div class="full"><p>Soal terpisah dari latihan soal umum, jadi progresnya juga tersimpan terpisah. Pilih topik di atas soal untuk latihan per skenario.</p></div>
+  <iframe id="u1quizf" class="quizf full" title="Latihan soal UTAP 1" loading="eager" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;id&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Latihan soal UTAP 1&lt;/title&gt;
+&lt;meta name=&quot;claude:search&quot; content=&quot;Kuis latihan soal vignette klinis pilihan ganda untuk ujian blok Multisistem kedokteran: syok, sepsis, luka bakar, krisis hipertensi, AKI, KAD, elektrolit, aritmia, perdarahan saluran cerna, keracunan, TB ekstra paru, infeksi anak, parasitologi, farmakologi, payudara dan gagal tumbuh. Pilih jawaban, langsung lihat pembahasan, saring per topik, dan ulangi soal yang salah. Mirip bank soal UKMPPD.&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1724);--ink:light-dark(#13202e,#e8eef5);--mut:light-dark(#5a6878,#9fb0c2);--band:light-dark(#16324f,#0a1e33);--card:light-dark(#f4f7fb,#15243a);--line:light-dark(#d9e1ea,#2a3d57);--acc:#ff6b4a;--ok:light-dark(#0a7d6a,#3fd0b4);--okbg:light-dark(#e3f6f1,#0f3a33);--no:light-dark(#c62f3a,#ff7a84);--nobg:light-dark(#fde8ea,#3d161c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:900px;margin:0 auto}
+header{background:var(--band);color:#fff}
+h1{font:800 clamp(30px,5vw,46px)/1.05 &quot;Plus Jakarta Sans&quot;,system-ui,sans-serif;margin:0 0 6px}
+header p{margin:0;color:#c5d4e6;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;align-items:end}
+.stat b{display:block;font:800 30px/1 &quot;Plus Jakarta Sans&quot;,sans-serif;color:#fff}
+.stat span{font-size:13px;color:#c5d4e6}
+.bar{flex:1 1 220px;height:10px;background:#ffffff26;border-radius:6px;overflow:hidden;align-self:center}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;margin-top:4px}
+.chips button{flex:none;border:1px solid #ffffff40;background:transparent;color:#fff;border-radius:22px;padding:0 14px;min-height:40px;font:500 14px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:#fff;color:var(--band);border-color:#fff}
+.chips button:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main .wrap{display:grid;gap:18px}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:14px}
+.tag{color:var(--ink);font-weight:600}
+.q{font:500 clamp(17px,2.2vw,19px)/1.55 Inter,sans-serif;margin:0}
+.opts{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.opts button{width:100%;text-align:left;display:flex;gap:12px;align-items:flex-start;background:var(--card);color:var(--ink);border:2px solid transparent;border-radius:12px;padding:12px 14px;min-height:48px;font:16px/1.45 Inter,sans-serif;cursor:pointer}
+.opts button:hover:not(:disabled){border-color:var(--line)}
+.opts button:disabled{cursor:default}
+.opts .k{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font-weight:600;font-size:14px}
+.opts .ok{background:var(--okbg);border-color:var(--ok)}
+.opts .ok .k{background:var(--ok);color:#fff}
+.opts .no{background:var(--nobg);border-color:var(--no)}
+.opts .no .k{background:var(--no);color:#fff}
+.ex{border-left:4px solid var(--ok);background:var(--card);padding:14px 16px;border-radius:0 12px 12px 0}
+.ex.bad{border-color:var(--no)}
+.ex h2{font:700 17px/1.3 &quot;Plus Jakarta Sans&quot;,sans-serif;margin:0 0 6px}
+.ex p{margin:0}
+.ex .hint{margin-top:8px;font-size:14px;color:var(--mut)}
+.opts .ot{display:grid;gap:5px}
+.opts .why{font-size:14px;line-height:1.45;color:var(--mut)}
+.opts .ok .why,.opts .no .why{color:var(--ink)}
+.nav{display:flex;gap:10px;flex-wrap:wrap}
+.nav button,.tools button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.nav .pri{background:var(--band);color:#fff;border-color:var(--band);margin-left:auto}
+:root[data-theme=dark] .nav .pri{background:#2b5d93;border-color:#2b5d93}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .nav .pri{background:#2b5d93;border-color:#2b5d93}}
+.nav button:disabled{opacity:.4;cursor:default}
+.tools{display:flex;gap:10px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dots button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--mut);font:600 13px Inter,sans-serif;cursor:pointer;padding:0}
+.dots .cur{border:2px solid var(--ink);color:var(--ink)}
+.dots .r{background:var(--ok);border-color:var(--ok);color:#fff}
+.dots .w{background:var(--no);border-color:var(--no);color:#fff}
+.empty{padding:30px 0;color:var(--mut)}
+footer{color:var(--mut);font-size:13px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header class=&quot;band&quot;&gt;
+ &lt;div class=&quot;wrap&quot;&gt;
+  &lt;h1&gt;Latihan soal UTAP 1&lt;/h1&gt;
+  &lt;p&gt;Skenario 1 (muntah darah), Skenario 2 (alkohol + benzodiazepin), Skenario 3 (PGK), dan tugas baca dr. Pangisti. Pilih jawaban, pembahasan langsung muncul.&lt;/p&gt;
+  &lt;div class=&quot;stats&quot;&gt;
+   &lt;div class=&quot;stat&quot;&gt;&lt;b id=&quot;sBenar&quot;&gt;0&lt;/b&gt;&lt;span&gt;benar&lt;/span&gt;&lt;/div&gt;
+   &lt;div class=&quot;stat&quot;&gt;&lt;b id=&quot;sSalah&quot;&gt;0&lt;/b&gt;&lt;span&gt;salah&lt;/span&gt;&lt;/div&gt;
+   &lt;div class=&quot;stat&quot;&gt;&lt;b id=&quot;sSkor&quot;&gt;–&lt;/b&gt;&lt;span&gt;skor&lt;/span&gt;&lt;/div&gt;
+   &lt;div class=&quot;bar&quot; aria-hidden=&quot;true&quot;&gt;&lt;i id=&quot;prog&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;chips&quot; id=&quot;chips&quot; role=&quot;group&quot; aria-label=&quot;Saring topik&quot;&gt;&lt;/div&gt;
+ &lt;/div&gt;
+&lt;/header&gt;
+&lt;main class=&quot;band&quot;&gt;
+ &lt;div class=&quot;wrap&quot;&gt;
+  &lt;div id=&quot;card&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;dots&quot; id=&quot;dots&quot; aria-label=&quot;Nomor soal&quot;&gt;&lt;/div&gt;
+  &lt;div class=&quot;tools&quot;&gt;
+   &lt;button id=&quot;bSalah&quot; type=&quot;button&quot;&gt;Ulangi yang salah saja&lt;/button&gt;
+   &lt;button id=&quot;bAcak&quot; type=&quot;button&quot;&gt;Acak urutan&lt;/button&gt;
+   &lt;button id=&quot;bReset&quot; type=&quot;button&quot;&gt;Mulai dari awal&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;footer&gt;Soal disusun dari wrap up skenario PBL kelompok B3 dan slide dr. Pangisti, dengan pedoman yang dirujuk di sana (Baveno VII, PNPK sirosis 2025, KDIGO 2024, StatPearls, MSD Manual). Kalau ada beda dengan tutor atau dosen, ikuti mereka.&lt;/footer&gt;
+ &lt;/div&gt;
+&lt;/main&gt;
+&lt;script&gt;
+{
+const T=[&quot;SK1 · Muntah darah&quot;, &quot;SK2 · Alkohol + benzodiazepin&quot;, &quot;SK3 · PGK stadium 5&quot;, &quot;Tugas baca · Leishmania &amp; Trypanosoma&quot;];
+const Q=[
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Tindakan pertama yang paling tepat?&quot;, [&quot;Endoskopi (EGD) segera sebelum resusitasi&quot;, &quot;Amankan ABC, pasang dua jalur IV besar, resusitasi cairan, ambil darah untuk cross-match&quot;, &quot;Propranolol oral untuk menurunkan tekanan porta&quot;, &quot;Transfusi trombosit karena trombosit 78.000&quot;, &quot;Pasang balon Sengstaken-Blakemore&quot;], 1, &quot;Pasien syok hemoragik (indeks syok ±1,5). Prinsipnya stabilisasi dulu: ABC, dua jalur IV besar, kristaloid, sampel lab + cross-match. Obat vasoaktif dan antibiotik dimulai segera; EGD dilakukan ≤12 jam setelah hemodinamik stabil.&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Pasien tidak mengalami ensefalopati. Kelas Child-Pugh pasien?&quot;, [&quot;Child-Pugh A&quot;, &quot;Child-Pugh B&quot;, &quot;Child-Pugh C&quot;, &quot;Tidak bisa dihitung tanpa kreatinin&quot;, &quot;Child-Pugh B karena belum ada ensefalopati&quot;], 2, &quot;Bilirubin &gt;3 (3), albumin &lt;2,8 (3), INR 1,7–2,3 (2), asites jelas (2–3), ensefalopati tidak ada (1). Total 11–12 = Child-Pugh C (10–15).&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Obat yang dimulai segera, bahkan sebelum endoskopi, untuk menurunkan aliran darah splanknik dan tekanan porta adalah?&quot;, [&quot;Terlipresin&quot;, &quot;Propranolol IV&quot;, &quot;Asam traneksamat&quot;, &quot;Vitamin K&quot;, &quot;Spironolakton&quot;], 0, &quot;Obat vasoaktif (terlipresin, oktreotid, atau somatostatin) diberikan sesegera mungkin pada dugaan perdarahan varises dan dilanjutkan 2–5 hari. Terlipresin: 2 mg/4 jam selama 48 jam, lalu 1 mg/4 jam.&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Antibiotik profilaksis yang dianjurkan pada perdarahan varises akut pasien ini?&quot;, [&quot;Tidak perlu antibiotik bila tidak demam&quot;, &quot;Seftriakson 1 g/24 jam IV selama 5–7 hari&quot;, &quot;Metronidazol 500 mg tiap 8 jam&quot;, &quot;Amoksisilin oral 3 hari&quot;, &quot;Vankomisin IV&quot;], 1, &quot;Sirosis dengan perdarahan SCBA berisiko tinggi infeksi bakteri berat (SBP, sepsis) yang juga memicu perdarahan ulang. Seftriakson 1 g/24 jam adalah lini pertama pada sirosis dekompensata; alternatif norfloksasin/siprofloksasin.&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Ambang transfusi PRC yang dianjurkan pada perdarahan varises?&quot;, [&quot;Hb &lt;10 g/dL&quot;, &quot;Hb ≤7 g/dL, target 7–9 g/dL&quot;, &quot;Hb ≤5 g/dL&quot;, &quot;Transfusi masif pada semua pasien perdarahan&quot;, &quot;Hematokrit &lt;40%&quot;], 1, &quot;Transfusi restriktif: PRC bila Hb ≤7, target 7–9. Transfusi berlebihan menaikkan tekanan porta dan risiko perdarahan ulang. Transfusi lebih awal dipertimbangkan pada perdarahan masif, penyakit jantung koroner, atau lansia.&quot;],
+[0, &quot;Hipertensi porta disebut bermakna klinis (varises esofagus mulai terbentuk) bila HVPG mencapai?&quot;, [&quot;≥5 mmHg&quot;, &quot;≥10 mmHg&quot;, &quot;≥12 mmHg&quot;, &quot;≥20 mmHg&quot;, &quot;≥2 mmHg&quot;], 1, &quot;Normal HVPG 1–5 mmHg. &gt;5 = hipertensi porta; ≥10 = bermakna klinis (varises terbentuk); ≥12 = varises berisiko pecah.&quot;],
+[0, &quot;Varises esofagus terbentuk karena anastomosis portosistemik antara?&quot;, [&quot;V. rektalis superior dan v. rektalis inferior&quot;, &quot;V. paraumbilikal dan v. epigastrika&quot;, &quot;V. gastrika sinistra (koronaria) dan v. azigos/esofageal&quot;, &quot;V. lienalis dan v. renalis sinistra&quot;, &quot;V. mesenterika dan vena retroperitoneal&quot;], 2, &quot;Varises esofagus = kolateral v. gastrika sinistra ke vena esofageal yang bermuara ke v. azigos (sistemik).&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Spider nevi dan ginekomastia pada pasien terutama disebabkan oleh?&quot;, [&quot;Hipertensi porta&quot;, &quot;Hipoalbuminemia&quot;, &quot;Hiperestrogenisme akibat metabolisme estrogen di hati menurun&quot;, &quot;Trombositopenia&quot;, &quot;Hiperbilirubinemia&quot;], 2, &quot;Hati sirotik gagal memetabolisme estrogen dan androstenedion dikonversi perifer menjadi estrogen. Hasilnya spider nevi, eritema palmaris, ginekomastia, atrofi testis.&quot;],
+[0, &quot;Menurut hukum Laplace, varises esofagus paling berisiko pecah bila?&quot;, [&quot;Varises kecil dengan dinding tebal&quot;, &quot;Varises besar, dinding tipis (red wale sign), tekanan intravarises tinggi&quot;, &quot;HVPG 6 mmHg&quot;, &quot;Child-Pugh A tanpa red sign&quot;, &quot;Varises di esofagus proksimal&quot;], 1, &quot;T = (P varises − P lumen) × r / w. Jari-jari besar, dinding tipis, dan tekanan tinggi menaikkan tegangan dinding sampai melebihi batas elastis. Faktor risiko lain: Child-Pugh B/C, HVPG ≥12.&quot;],
+[0, &quot;Setelah perdarahan varises berhasil dihentikan dan pasien stabil, profilaksis sekunder yang tepat adalah?&quot;, [&quot;PPI jangka panjang saja&quot;, &quot;NSBB (propranolol/karvedilol) dikombinasi ligasi varises (EBL) serial&quot;, &quot;Seftriakson jangka panjang&quot;, &quot;Transfusi rutin tiap bulan&quot;, &quot;Oktreotid oral&quot;], 1, &quot;Kombinasi NSBB + EBL serial menurunkan perdarahan ulang. Target nadi 55–60 dan sistolik &gt;90.&quot;],
+[0, &quot;Pria 54 tahun, riwayat hepatitis B kronik tanpa terapi, datang dengan muntah darah segar 3× dan BAB hitam. TD 85/55, nadi 124, akral dingin, asites, spider nevi, splenomegali. Hb 7,2; trombosit 78.000; albumin 2,4; bilirubin 3,8; INR 1,8. Laktulosa diberikan pada pasien ini karena?&quot;, [&quot;Mengatasi konstipasi akibat opioid&quot;, &quot;Darah di saluran cerna adalah beban protein yang diubah bakteri menjadi amonia, sehingga dapat mencetuskan ensefalopati&quot;, &quot;Menurunkan tekanan porta&quot;, &quot;Mempercepat penyembuhan ulkus pasca-ligasi&quot;, &quot;Mengoreksi hipoalbuminemia&quot;], 1, &quot;Laktulosa membersihkan darah dari lumen usus dan menurunkan pembentukan serta absorpsi amonia sehingga mencegah ensefalopati hepatik.&quot;],
+[0, &quot;Pasien sirosis dengan asites tegang menjalani parasentesis 7 liter. Yang harus diberikan?&quot;, [&quot;FFP 2 unit&quot;, &quot;Albumin IV 6–8 g per liter cairan asites yang dikeluarkan&quot;, &quot;Kristaloid 7 liter&quot;, &quot;Tidak perlu apa-apa&quot;, &quot;Furosemid IV dosis tinggi&quot;], 1, &quot;Parasentesis volume besar (&gt;5 L) wajib disertai albumin 6–8 g/L untuk mencegah disfungsi sirkulasi pascaparasentesis. Albumin tidak dipakai untuk mengoreksi hipoalbuminemia rutin.&quot;],
+[0, &quot;Anjuran nutrisi yang BENAR untuk pasien sirosis?&quot;, [&quot;Batasi protein &lt;0,5 g/kg pada ensefalopati&quot;, &quot;Protein 1,2–1,5 g/kg/hari, makan kecil 3–5×, late evening snack, jangan puasa &gt;6 jam&quot;, &quot;Puasa 12 jam untuk mengistirahatkan hati&quot;, &quot;Diet bebas garam total&quot;, &quot;Energi 20 kkal/kg/hari&quot;], 1, &quot;Sirosis bersifat katabolik dan cadangan glikogennya kecil. Protein tidak dibatasi, termasuk pada ensefalopati, karena otot membantu membersihkan amonia. Garam dibatasi 5–6 g/hari, bukan nol.&quot;],
+[1, &quot;Pria 24 tahun dibawa ke IGD tidak sadar setelah pesta, minum alkohol banyak dan beberapa pil Xanax. GCS E2V3M5, TD 95/60, nadi 108, RR 10, suhu 35,8 °C, SpO₂ 91%, bau alkohol, pupil refleks cahaya +/+. GDS 52 mg/dL, etanol 210 mg/dL, urin benzodiazepin positif. Nilai GCS pasien dan artinya?&quot;, [&quot;8, intubasi wajib&quot;, &quot;10, penurunan kesadaran sedang&quot;, &quot;12, ringan&quot;, &quot;13, ringan&quot;, &quot;7, koma&quot;], 1, &quot;E2 + V3 + M5 = 10. GCS 9–12 = sedang. Intubasi dipertimbangkan bila GCS ≤8, apnea, atau ventilasi tidak adekuat; pasien perlu O₂, posisi miring, dan pemantauan ketat.&quot;],
+[1, &quot;Pria 24 tahun dibawa ke IGD tidak sadar setelah pesta, minum alkohol banyak dan beberapa pil Xanax. GCS E2V3M5, TD 95/60, nadi 108, RR 10, suhu 35,8 °C, SpO₂ 91%, bau alkohol, pupil refleks cahaya +/+. GDS 52 mg/dL, etanol 210 mg/dL, urin benzodiazepin positif. Setelah jalan napas aman, tata laksana untuk GDS 52 mg/dL adalah?&quot;, [&quot;Flumazenil IV&quot;, &quot;Arang aktif per NGT&quot;, &quot;Tiamin 100 mg IV lalu/bersamaan dekstrosa IV&quot;, &quot;Insulin + glukosa&quot;, &quot;Hemodialisis segera&quot;], 2, &quot;Hipoglikemia harus dikoreksi segera dengan dekstrosa. Tiamin diberikan sebelum atau bersama glukosa untuk mencegah ensefalopati Wernicke pada peminum.&quot;],
+[1, &quot;Mekanisme hipoglikemia pada intoksikasi alkohol akut?&quot;, [&quot;Alkohol merangsang sekresi insulin berlebihan&quot;, &quot;Rasio NADH/NAD⁺ meningkat sehingga glukoneogenesis terhambat&quot;, &quot;Alkohol meningkatkan ekskresi glukosa urin&quot;, &quot;Alkohol menghambat absorpsi glukosa di usus&quot;, &quot;Alkohol menstimulasi glukagon&quot;], 1, &quot;Oksidasi etanol oleh ADH dan ALDH menghasilkan NADH. NADH berlebih menggeser piruvat ke laktat dan oksaloasetat ke malat sehingga substrat glukoneogenesis habis. Risiko makin tinggi bila puasa atau malnutrisi (glikogen habis).&quot;],
+[1, &quot;Perbedaan mekanisme benzodiazepin dan barbiturat pada reseptor GABA-A?&quot;, [&quot;Benzodiazepin memperpanjang durasi pembukaan kanal Cl⁻&quot;, &quot;Benzodiazepin meningkatkan frekuensi pembukaan kanal Cl⁻; barbiturat memperpanjang durasinya&quot;, &quot;Keduanya memblok reseptor NMDA&quot;, &quot;Benzodiazepin meningkatkan pelepasan GABA&quot;, &quot;Barbiturat bekerja di reseptor opioid μ&quot;], 1, &quot;Benzodiazepin = modulator alosterik yang menaikkan frekuensi pembukaan kanal (butuh GABA, ada efek langit-langit). Barbiturat memperpanjang durasi dan pada dosis tinggi membuka kanal langsung, sehingga lebih mematikan.&quot;],
+[1, &quot;Pria 24 tahun dibawa ke IGD tidak sadar setelah pesta, minum alkohol banyak dan beberapa pil Xanax. GCS E2V3M5, TD 95/60, nadi 108, RR 10, suhu 35,8 °C, SpO₂ 91%, bau alkohol, pupil refleks cahaya +/+. GDS 52 mg/dL, etanol 210 mg/dL, urin benzodiazepin positif. Mengapa kombinasi alkohol dan benzodiazepin jauh lebih berbahaya?&quot;, [&quot;Keduanya merangsang pusat napas&quot;, &quot;Keduanya memperkuat inhibisi GABA-A sehingga depresi SSP dan napas aditif/sinergis&quot;, &quot;Benzodiazepin mempercepat metabolisme alkohol&quot;, &quot;Alkohol menetralkan efek benzodiazepin&quot;, &quot;Keduanya menyebabkan hipertermia&quot;], 1, &quot;Dua zat GABA-ergik pada reseptor yang sama menekan korteks, serebelum, dan pusat napas sekaligus. Alkohol akut juga memperlambat metabolisme benzodiazepin sehingga kadarnya lebih tinggi dan lebih lama.&quot;],
+[1, &quot;Pria 24 tahun dibawa ke IGD tidak sadar setelah pesta, minum alkohol banyak dan beberapa pil Xanax. GCS E2V3M5, TD 95/60, nadi 108, RR 10, suhu 35,8 °C, SpO₂ 91%, bau alkohol, pupil refleks cahaya +/+. GDS 52 mg/dL, etanol 210 mg/dL, urin benzodiazepin positif. Kadar etanol 210 mg/dL termasuk derajat?&quot;, [&quot;Awal (20–50)&quot;, &quot;Ringan (50–100)&quot;, &quot;Sedang (100–200)&quot;, &quot;Berat (200–500)&quot;, &quot;Fatal (&gt;500)&quot;], 3, &quot;200–500 mg/dL: amnesia, diplopia, muntah, hipotermia, hipotensi, depresi napas, koma. Sesuai gambaran pasien.&quot;],
+[1, &quot;Tindakan yang TIDAK dianjurkan pada intoksikasi alkohol akut?&quot;, [&quot;Posisi miring untuk mencegah aspirasi&quot;, &quot;Cek gula darah kapiler&quot;, &quot;Arang aktif rutin&quot;, &quot;Cairan IV untuk hipotensi&quot;, &quot;Observasi sampai pasien sadar dan bisa berjalan stabil&quot;], 2, &quot;Alkohol diserap sangat cepat sehingga arang aktif tidak bermanfaat, dan pada pasien mengantuk justru menambah risiko aspirasi.&quot;],
+[1, &quot;Mengapa flumazenil tidak dianjurkan rutin pada overdosis benzodiazepin dewasa dengan riwayat penggunaan obat?&quot;, [&quot;Tidak efektif membalik efek benzodiazepin&quot;, &quot;Dapat mencetuskan putus zat akut dan kejang, efeknya hanya ±1 jam&quot;, &quot;Menyebabkan depresi napas&quot;, &quot;Harus diberikan per oral&quot;, &quot;Berinteraksi dengan alkohol menjadi toksik&quot;], 1, &quot;Flumazenil antagonis kompetitif. Pada pengguna kronik atau koingesti prokonvulsan dapat memicu kejang dan aritmia; efek singkat sehingga sedasi bisa kambuh. Terapi utama suportif.&quot;],
+[1, &quot;Temuan yang paling mengarahkan ke intoksikasi opioid, bukan alkohol/benzodiazepin?&quot;, [&quot;Bau alkohol pada napas&quot;, &quot;Nistagmus&quot;, &quot;Pupil pinpoint dengan depresi napas berat yang membaik dengan nalokson&quot;, &quot;Ataksia&quot;, &quot;Gula darah rendah&quot;], 2, &quot;Trias opioid: penurunan kesadaran, depresi napas, pupil pinpoint. Respons terhadap nalokson bersifat diagnostik.&quot;],
+[1, &quot;Seorang peminum berat berhenti minum mendadak. Delirium tremens biasanya muncul?&quot;, [&quot;1–2 jam&quot;, &quot;6–12 jam&quot;, &quot;12–24 jam&quot;, &quot;48–72 jam&quot;, &quot;2 minggu&quot;], 3, &quot;Putus alkohol: tremor 6–12 jam, kejang 6–48 jam, halusinosis 12–24 jam, delirium tremens 48–72 jam (mortalitas 1–10%). Terapi dengan benzodiazepin kerja panjang (toleransi silang).&quot;],
+[1, &quot;Dasar hukum Islam yang memperluas larangan khamr ke narkoba dan penyalahgunaan obat penenang adalah?&quot;, [&quot;Al-Baqarah 219 saja&quot;, &quot;Hadis &#x27;Setiap yang memabukkan adalah khamr dan setiap khamr haram&#x27; (HR Muslim) dengan qiyas berdasarkan sifat memabukkan&quot;, &quot;Ijma bahwa hanya minuman anggur yang haram&quot;, &quot;Fatwa yang membolehkan benzodiazepin untuk rekreasi&quot;, &quot;An-Nahl 67&quot;], 1, &quot;Keharaman ditentukan oleh sifat memabukkan (iskar), bukan nama atau bentuknya. Fatwa MUI No. 53/2014: penyalahgunaan narkoba di luar kepentingan kesehatan haram. Penggunaan medis yang sah tidak termasuk.&quot;],
+[1, &quot;Menurut UU No. 35 Tahun 2009 Pasal 54, pecandu narkotika wajib menjalani?&quot;, [&quot;Pidana penjara tanpa rehabilitasi&quot;, &quot;Rehabilitasi medis dan rehabilitasi sosial&quot;, &quot;Detoksifikasi saja&quot;, &quot;Wajib lapor polisi lalu dibebaskan&quot;, &quot;Pengobatan alternatif&quot;], 1, &quot;Pecandu dan korban penyalahgunaan wajib rehabilitasi medis dan sosial; melapor ke IPWL membuatnya diproses rehabilitasi, bukan pidana. Tahapan: detoksifikasi → rehabilitasi sosial → pascarehabilitasi.&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. Kategori LFG pasien menurut KDIGO?&quot;, [&quot;G3b&quot;, &quot;G4&quot;, &quot;G5&quot;, &quot;G3a&quot;, &quot;Belum bisa disebut PGK&quot;], 2, &quot;eLFG 2,6 (&lt;15) = G5, butuh terapi pengganti ginjal. Riwayat hipertensi lama dan anemia mendukung kronik.&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. Interpretasi analisis gas darah pasien?&quot;, [&quot;Asidosis metabolik terkompensasi sempurna&quot;, &quot;Asidosis metabolik disertai asidosis respiratorik (campuran)&quot;, &quot;Alkalosis respiratorik&quot;, &quot;Asidosis respiratorik murni&quot;, &quot;Normal&quot;], 1, &quot;Winter: pCO₂ harapan = 1,5 × 10,8 + 8 ≈ 24 ± 2. pCO₂ 40 jauh di atas harapan → ada retensi CO₂ (gagal napas) = asidosis campuran. pH 6,99 sangat berat.&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. EKG menunjukkan gelombang T tinggi runcing. Obat PERTAMA untuk melindungi jantung?&quot;, [&quot;Insulin + glukosa&quot;, &quot;Kalsium glukonat 10% IV&quot;, &quot;Furosemid IV&quot;, &quot;Patiromer oral&quot;, &quot;Natrium bikarbonat IV&quot;], 1, &quot;Kalsium glukonat menstabilkan membran miokard dalam hitungan menit tetapi tidak menurunkan K. Setelah itu insulin + glukosa (geser K ke sel), lalu buang K (diuretik, pengikat, dialisis).&quot;],
+[2, &quot;Obat yang menurunkan kalium serum dengan cara memindahkan kalium ke dalam sel?&quot;, [&quot;Kalsium glukonat&quot;, &quot;Insulin reguler + dekstrosa&quot;, &quot;Furosemid&quot;, &quot;Sodium zirconium cyclosilicate&quot;, &quot;Hemodialisis&quot;], 1, &quot;Insulin mengaktifkan pompa Na-K-ATPase sehingga K masuk sel; dekstrosa mencegah hipoglikemia. Salbutamol dan bikarbonat juga menggeser K.&quot;],
+[2, &quot;Berikut adalah indikasi hemodialisis segera (AEIOU), KECUALI?&quot;, [&quot;Asidosis metabolik berat refrakter&quot;, &quot;Hiperkalemia refrakter&quot;, &quot;Edema paru refrakter diuretik&quot;, &quot;Ensefalopati atau perikarditis uremik&quot;, &quot;Kreatinin 5 mg/dL tanpa gejala dan tanpa komplikasi&quot;], 4, &quot;AEIOU: Acidosis, Electrolyte (K), Intoxication, Overload, Uremia. Angka kreatinin saja tanpa komplikasi bukan indikasi HD emergensi. Pasien ini memenuhi A, E, O, U.&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. Penyebab utama anemia (Hb 7,1) pada pasien?&quot;, [&quot;Defisiensi vitamin B12&quot;, &quot;Penurunan produksi eritropoietin oleh ginjal, ditambah umur eritrosit memendek oleh toksin uremik&quot;, &quot;Perdarahan saluran cerna akut&quot;, &quot;Hemolisis autoimun&quot;, &quot;Talasemia&quot;], 1, &quot;Fibrosis interstisial menurunkan produksi EPO; toksin uremik merusak eritrosit. Terapi: koreksi besi + ESA (epoetin/darbepoetin); transfusi bila berat dengan indikasi.&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. Pada RSI pasien ini, pelumpuh otot yang sebaiknya dihindari?&quot;, [&quot;Rokuronium&quot;, &quot;Suksinilkolin&quot;, &quot;Vekuronium&quot;, &quot;Atrakurium&quot;, &quot;Cisatrakurium&quot;], 1, &quot;Suksinilkolin (depolarisasi) menaikkan K serum ±0,5 mEq/L dan berbahaya pada hiperkalemia (K 6,5). Pilih rokuronium 0,6–1,2 mg/kg.&quot;],
+[2, &quot;Cara paling andal mengonfirmasi ETT berada di trakea?&quot;, [&quot;Auskultasi epigastrium saja&quot;, &quot;Kapnografi gelombang EtCO₂&quot;, &quot;Melihat embun di dalam tabung&quot;, &quot;Pengembangan dada&quot;, &quot;SpO₂ naik&quot;], 1, &quot;Kapnografi gelombang (EtCO₂ menetap beberapa napas) adalah konfirmasi utama, didukung auskultasi simetris, tidak ada gurgling epigastrium, dan foto toraks (ujung di atas karina).&quot;],
+[2, &quot;Pria 40 tahun, hipertensi 5 tahun tidak berobat teratur, sesak 2 hari. GCS 8, TD 190/110, nadi 116, RR 39, SpO₂ 90%, ronki basal, edema tungkai. Hb 7,1; ureum 234; kreatinin 20,27; eLFG 2,6; Na 129; K 6,5; pH 6,99; pCO₂ 40; HCO₃ 10,8. Target penurunan tekanan darah pada hipertensi emergensi pasien ini?&quot;, [&quot;Turunkan ke normal dalam 1 jam&quot;, &quot;Turunkan MAP maksimal 25% dalam 1 jam pertama, lalu 160/100–110 dalam 2–6 jam&quot;, &quot;Tidak perlu diturunkan karena akan dialisis&quot;, &quot;Nifedipin sublingual&quot;, &quot;Turunkan 50% dalam 30 menit&quot;], 1, &quot;Penurunan terlalu cepat menimbulkan iskemia organ (otak, jantung, ginjal). Pakai obat IV titrasi; nitrogliserin cocok bila ada edema paru.&quot;],
+[2, &quot;Definisi penyakit ginjal kronik (KDIGO)?&quot;, [&quot;LFG &lt;90 sekali pemeriksaan&quot;, &quot;Kelainan struktur atau fungsi ginjal ≥3 bulan (LFG &lt;60 atau penanda kerusakan seperti albuminuria)&quot;, &quot;Kreatinin naik 0,3 mg/dL dalam 48 jam&quot;, &quot;Proteinuria dipstik +1&quot;, &quot;Ginjal membesar di USG&quot;], 1, &quot;Durasi ≥3 bulan membedakan PGK dari AKI/AKD. Kronisitas tidak boleh disimpulkan dari satu nilai eGFR.&quot;],
+[2, &quot;Pada penilaian LEMON, aturan 3-3-2 berarti?&quot;, [&quot;3 jari buka mulut, 3 jari hioid–dagu, 2 jari tiroid–dasar mulut&quot;, &quot;3 kali percobaan, 3 menit, 2 operator&quot;, &quot;Mallampati 3, ETT 3, bougie 2&quot;, &quot;3 cm, 3 cm, 2 cm kedalaman ETT&quot;, &quot;3 L O₂, 3 menit preoksigenasi, 2 orang&quot;], 0, &quot;Jarak yang kurang dari 3-3-2 memprediksi laringoskopi sulit. LEMON: Look, Evaluate 3-3-2, Mallampati, Obstruction/Obesity, Neck mobility.&quot;],
+[2, &quot;Alasan ACEi/ARB memperlambat progresi PGK dengan albuminuria?&quot;, [&quot;Menaikkan LFG secara permanen&quot;, &quot;Menurunkan tekanan intraglomerulus (dilatasi arteriol eferen) sehingga hiperfiltrasi dan proteinuria berkurang&quot;, &quot;Meningkatkan eritropoietin&quot;, &quot;Membuang kalium&quot;, &quot;Mencegah asidosis&quot;], 1, &quot;Progresi PGK didorong hiperfiltrasi nefron sisa yang dimediasi RAS intrarenal. ACEi/ARB menurunkan tekanan intraglomerulus. Pantau K dan kreatinin; pada K 6,5 obat ini ditunda dulu.&quot;],
+[2, &quot;Anjuran asupan protein pada PGK G3–G5 yang BELUM dialisis?&quot;, [&quot;2,0 g/kg/hari&quot;, &quot;0,8 g/kg/hari&quot;, &quot;Bebas tanpa batas&quot;, &quot;0,2 g/kg/hari&quot;, &quot;1,5 g/kg/hari&quot;], 1, &quot;Sekitar 0,8 g/kg/hari untuk mengurangi pembentukan ureum. Setelah dialisis kebutuhan protein lebih tinggi karena protein hilang saat dialisis.&quot;],
+[2, &quot;Pada pemasangan ETT dengan bilah lengkung (Macintosh), ujung bilah ditempatkan di?&quot;, [&quot;Di bawah epiglotis langsung&quot;, &quot;Valekula&quot;, &quot;Esofagus&quot;, &quot;Pita suara&quot;, &quot;Palatum mole&quot;], 1, &quot;Bilah Macintosh diletakkan di valekula (antara pangkal lidah dan epiglotis), lalu diangkat searah gagang. Bilah lurus (Miller) mengangkat epiglotis langsung.&quot;],
+[3, &quot;Laki-laki pekerja dari India dengan demam lama, splenomegali masif, pansitopenia, dan kulit menghitam. Aspirat limpa menunjukkan badan Leishman-Donovan. Diagnosis?&quot;, [&quot;Oriental sore&quot;, &quot;Kala-azar (L. donovani)&quot;, &quot;Espundia&quot;, &quot;Chagas&quot;, &quot;Sleeping sickness&quot;], 1, &quot;Leishmaniasis viseral oleh L. donovani: splenomegali masif, pansitopenia, hiperpigmentasi. Badan Leishman-Donovan = amastigot dalam makrofag.&quot;],
+[3, &quot;Stadium Leishmania yang infektif bagi manusia dan berada di lalat pasir?&quot;, [&quot;Amastigot&quot;, &quot;Promastigot&quot;, &quot;Epimastigot&quot;, &quot;Tripomastigot&quot;, &quot;Kista&quot;], 1, &quot;Promastigot (metasiklik) disuntikkan lalat pasir saat menggigit, lalu difagosit makrofag dan berubah menjadi amastigot.&quot;],
+[3, &quot;Anak dari Amerika Selatan dengan edema kelopak mata unilateral tidak nyeri setelah digigit serangga saat tidur. Penyebab dan vektornya?&quot;, [&quot;T. brucei, lalat tsetse&quot;, &quot;T. cruzi, kutu triatoma&quot;, &quot;L. donovani, lalat pasir&quot;, &quot;L. braziliensis, lalat pasir&quot;, &quot;Plasmodium, nyamuk Anopheles&quot;], 1, &quot;Tanda Romaña = Chagas akut. T. cruzi menular lewat tinja triatoma (posterior kontaminatif) yang masuk ke konjungtiva.&quot;],
+[3, &quot;Pembesaran kelenjar getah bening servikal posterior (tanda Winterbottom) khas untuk?&quot;, [&quot;Chagas&quot;, &quot;Sleeping sickness (T. brucei)&quot;, &quot;Kala-azar&quot;, &quot;Oriental sore&quot;, &quot;Toksoplasmosis&quot;], 1, &quot;Tripanosomiasis Afrika stadium hematolimfatik. Vektor lalat tsetse (Glossina). Stadium SSP: gangguan tidur, koma.&quot;],
+[3, &quot;Komplikasi kronik penyakit Chagas?&quot;, [&quot;Splenomegali masif&quot;, &quot;Kardiomiopati, megaesofagus, megakolon&quot;, &quot;Ulkus tepi meninggi&quot;, &quot;Kerusakan tulang rawan hidung&quot;, &quot;Gangguan siklus tidur&quot;], 1, &quot;T. cruzi merusak sel otot dan pleksus saraf otonom sehingga terjadi kardiomiopati dan dilatasi organ berongga.&quot;],
+[3, &quot;Medium biakan khas untuk Leishmania?&quot;, [&quot;Löwenstein-Jensen&quot;, &quot;Novy-MacNeal-Nicolle (NNN)&quot;, &quot;Thayer-Martin&quot;, &quot;Sabouraud&quot;, &quot;MacConkey&quot;], 1, &quot;Medium NNN dipakai untuk menumbuhkan promastigot Leishmania (dan Trypanosoma). Diagnosis lain: sediaan Giemsa, serologi (aglutinasi langsung, ELISA), PCR.&quot;],
+[3, &quot;Pelancong dari Timur Tengah dengan ulkus kulit tidak nyeri bertepi meninggi di lengan. Spesimen terbaik untuk menemukan parasit?&quot;, [&quot;Darah tepi&quot;, &quot;Kerokan atau biopsi tepi ulkus&quot;, &quot;Dasar ulkus yang nekrotik&quot;, &quot;Urin&quot;, &quot;LCS&quot;], 1, &quot;Oriental sore (L. tropica/major): parasit berada di sel RE kulit dekat tempat gigitan, paling banyak di tepi ulkus yang aktif.&quot;],
+[3, &quot;Leishmaniasis mukokutan (espundia) yang merusak tulang rawan hidung dan palatum disebabkan oleh?&quot;, [&quot;L. donovani&quot;, &quot;L. tropica&quot;, &quot;L. braziliensis&quot;, &quot;T. cruzi&quot;, &quot;T. brucei&quot;], 2, &quot;L. braziliensis (Amerika Selatan): lesi kulit dapat menyebar ke mukosa dan merusak struktur nasofaring.&quot;],
+[3, &quot;Obat pilihan untuk penyakit Chagas?&quot;, [&quot;Melarsoprol&quot;, &quot;Benznidazol atau nifurtimox&quot;, &quot;Antimon pentavalen&quot;, &quot;Klorokuin&quot;, &quot;Albendazol&quot;], 1, &quot;Chagas: benznidazol/nifurtimox. Leishmaniasis: antimon pentavalen, amfoterisin B liposomal, miltefosin. Sleeping sickness stadium SSP: melarsoprol/eflornitin.&quot;]
+];
+const L=&quot;ABCDE&quot;;
+const E=[[&quot;EGD dikerjakan setelah resusitasi awal, idealnya ≤12 jam; tidak mendahului ABC.&quot;, &quot;Benar: stabilisasi hemodinamik selalu langkah pertama.&quot;, &quot;NSBB dipakai untuk profilaksis setelah stabil; pada syok justru memperburuk hipotensi.&quot;, &quot;Trombosit diberikan bila perdarahan berat dengan trombosit &lt;50.000.&quot;, &quot;Balon tamponade hanya jembatan bila perdarahan tidak terkontrol dengan vasoaktif + endoskopi.&quot;], [&quot;A = 5–6 poin, pasien jauh di atasnya.&quot;, &quot;B = 7–9 poin; pasien sudah ≥11.&quot;, &quot;Benar: total 11–12 poin.&quot;, &quot;Kreatinin dipakai MELD, bukan Child-Pugh.&quot;, &quot;Tanpa ensefalopati pun total poin sudah masuk C.&quot;], [&quot;Benar: analog vasopresin, vasokonstriksi splanknik.&quot;, &quot;NSBB tidak dipakai pada fase akut dengan syok.&quot;, &quot;Asam traneksamat tidak direkomendasikan untuk perdarahan varises.&quot;, &quot;Vitamin K mengoreksi koagulopati, tidak menurunkan tekanan porta.&quot;, &quot;Diuretik untuk asites kronik, bukan perdarahan akut.&quot;], [&quot;Profilaksis diberikan pada setiap perdarahan varises, tanpa menunggu demam.&quot;, &quot;Benar.&quot;, &quot;Bukan pilihan profilaksis SBP.&quot;, &quot;Tidak sesuai pedoman.&quot;, &quot;Tidak sesuai pedoman.&quot;], [&quot;Liberal; menaikkan tekanan porta.&quot;, &quot;Benar.&quot;, &quot;Terlalu rendah, membahayakan perfusi.&quot;, &quot;Tidak sesuai prinsip restriktif.&quot;, &quot;Ht bukan patokan transfusi pada perdarahan akut.&quot;], [&quot;Batas hipertensi porta, belum bermakna klinis.&quot;, &quot;Benar.&quot;, &quot;Ambang risiko ruptur varises.&quot;, &quot;Terlalu tinggi.&quot;, &quot;Masih normal.&quot;], [&quot;Itu hemoroid.&quot;, &quot;Itu caput medusae.&quot;, &quot;Benar.&quot;, &quot;Shunt splenorenal.&quot;, &quot;Kolateral retroperitoneal.&quot;], [&quot;Penyebab splenomegali, caput medusae, varises.&quot;, &quot;Penyebab edema dan asites.&quot;, &quot;Benar.&quot;, &quot;Penyebab mudah memar.&quot;, &quot;Penyebab ikterus.&quot;], [&quot;Tegangan dinding rendah.&quot;, &quot;Benar.&quot;, &quot;Belum bermakna klinis.&quot;, &quot;Risiko rendah.&quot;, &quot;Varises terutama di esofagus distal dekat gastroesophageal junction.&quot;], [&quot;PPI hanya singkat pasca-ligasi.&quot;, &quot;Benar.&quot;, &quot;Antibiotik profilaksis jangka pendek 5–7 hari.&quot;, &quot;Tidak ada indikasi.&quot;, &quot;Oktreotid dipakai IV pada fase akut.&quot;], [&quot;Bukan alasannya.&quot;, &quot;Benar.&quot;, &quot;Itu peran vasoaktif dan NSBB.&quot;, &quot;Itu peran PPI.&quot;, &quot;Laktulosa tidak memengaruhi albumin.&quot;], [&quot;FFP tidak mencegah disfungsi sirkulasi.&quot;, &quot;Benar.&quot;, &quot;Kristaloid kurang efektif dan memperberat asites.&quot;, &quot;Berisiko gangguan sirkulasi dan AKI.&quot;, &quot;Bukan pengganti albumin.&quot;], [&quot;Pembatasan protein mempercepat sarkopenia.&quot;, &quot;Benar.&quot;, &quot;Puasa memicu katabolisme otot.&quot;, &quot;Terlalu hambar, asupan makin turun.&quot;, &quot;Kebutuhan ±35 kkal/kg/hari.&quot;], [&quot;Penjumlahan salah.&quot;, &quot;Benar.&quot;, &quot;Penjumlahan salah.&quot;, &quot;Penjumlahan salah.&quot;, &quot;Penjumlahan salah.&quot;], [&quot;Tidak mengatasi hipoglikemia dan berisiko kejang.&quot;, &quot;Tidak bermanfaat untuk alkohol dan berisiko aspirasi.&quot;, &quot;Benar.&quot;, &quot;Insulin justru menurunkan gula.&quot;, &quot;Tidak ada indikasi pada BAC 210 tanpa instabilitas berat.&quot;], [&quot;Bukan mekanisme utama.&quot;, &quot;Benar.&quot;, &quot;Tidak terjadi.&quot;, &quot;Bukan mekanisme utama.&quot;, &quot;Glukagon justru menaikkan gula.&quot;], [&quot;Itu barbiturat.&quot;, &quot;Benar.&quot;, &quot;NMDA dihambat oleh alkohol, bukan mekanisme utama keduanya.&quot;, &quot;Benzodiazepin tidak mengubah produksi/pelepasan GABA.&quot;, &quot;Salah reseptor.&quot;], [&quot;Keduanya menekan pusat napas.&quot;, &quot;Benar.&quot;, &quot;Justru sebaliknya pada konsumsi akut.&quot;, &quot;Keduanya saling menguatkan.&quot;, &quot;Keduanya cenderung hipotermia.&quot;], [&quot;Hanya sedasi ringan.&quot;, &quot;Euforia, disinhibisi.&quot;, &quot;Sempoyongan, cadel, nistagmus.&quot;, &quot;Benar.&quot;, &quot;Belum mencapai &gt;500.&quot;], [&quot;Dianjurkan.&quot;, &quot;Wajib.&quot;, &quot;Benar, ini yang tidak dianjurkan.&quot;, &quot;Dianjurkan.&quot;, &quot;Dianjurkan; keputusan pulang berdasar klinis, bukan angka BAC.&quot;], [&quot;Flumazenil efektif, masalahnya risiko.&quot;, &quot;Benar.&quot;, &quot;Flumazenil tidak menekan napas.&quot;, &quot;Diberikan IV.&quot;, &quot;Bukan alasannya.&quot;], [&quot;Khas alkohol.&quot;, &quot;Khas alkohol/sedatif.&quot;, &quot;Benar.&quot;, &quot;Khas alkohol/sedatif.&quot;, &quot;Mengarah hipoglikemia.&quot;], [&quot;Terlalu cepat.&quot;, &quot;Tremor/gejala ringan.&quot;, &quot;Halusinosis alkoholik.&quot;, &quot;Benar.&quot;, &quot;Terlalu lambat.&quot;], [&quot;Tahap kedua pengharaman, belum final.&quot;, &quot;Benar.&quot;, &quot;Tidak benar.&quot;, &quot;Tidak ada.&quot;, &quot;Tahap pertama, belum hukum.&quot;], [&quot;Tidak sesuai pasal 54.&quot;, &quot;Benar.&quot;, &quot;Detoksifikasi hanya bagian awal.&quot;, &quot;Lapor ke IPWL untuk rehabilitasi.&quot;, &quot;Tidak sesuai.&quot;], [&quot;G3b 30–44.&quot;, &quot;G4 15–29.&quot;, &quot;Benar.&quot;, &quot;G3a 45–59.&quot;, &quot;Data klinis mendukung PGK G5.&quot;], [&quot;pH 6,99 jelas tidak terkompensasi.&quot;, &quot;Benar.&quot;, &quot;pH asam.&quot;, &quot;HCO₃ 10,8 menunjukkan komponen metabolik.&quot;, &quot;Sangat abnormal.&quot;], [&quot;Langkah kedua: menggeser K ke dalam sel.&quot;, &quot;Benar.&quot;, &quot;Membuang K tapi lambat dan butuh fungsi ginjal.&quot;, &quot;Pengikat K, onset lambat.&quot;, &quot;Bisa membantu bila asidosis berat, bukan pelindung membran.&quot;], [&quot;Hanya stabilisasi membran.&quot;, &quot;Benar.&quot;, &quot;Ekskresi ginjal.&quot;, &quot;Mengikat K di usus.&quot;, &quot;Membuang K dari tubuh.&quot;], [&quot;Indikasi (A).&quot;, &quot;Indikasi (E).&quot;, &quot;Indikasi (O).&quot;, &quot;Indikasi (U).&quot;, &quot;Benar, bukan indikasi emergensi.&quot;], [&quot;Tidak ada data.&quot;, &quot;Benar.&quot;, &quot;Tidak ada data perdarahan.&quot;, &quot;Tidak ada data.&quot;, &quot;Tidak ada data.&quot;], [&quot;Pilihan yang dianjurkan.&quot;, &quot;Benar, harus dihindari.&quot;, &quot;Non-depolarisasi, tidak menaikkan K.&quot;, &quot;Non-depolarisasi.&quot;, &quot;Non-depolarisasi.&quot;], [&quot;Hanya pendukung.&quot;, &quot;Benar.&quot;, &quot;Tidak andal.&quot;, &quot;Tidak andal sendirian.&quot;, &quot;Lambat dan tidak spesifik.&quot;], [&quot;Terlalu cepat, risiko iskemia.&quot;, &quot;Benar.&quot;, &quot;Kerusakan organ target sedang berlangsung.&quot;, &quot;Tidak dianjurkan (penurunan tak terkendali).&quot;, &quot;Terlalu agresif.&quot;], [&quot;Satu kali pemeriksaan tidak cukup.&quot;, &quot;Benar.&quot;, &quot;Itu kriteria AKI.&quot;, &quot;Dipstik tidak lagi direkomendasikan; perlu uACR berulang.&quot;, &quot;PGK lanjut umumnya ginjal mengecil.&quot;], [&quot;Benar.&quot;, &quot;Bukan.&quot;, &quot;Bukan.&quot;, &quot;Bukan.&quot;, &quot;Bukan.&quot;], [&quot;LFG bisa turun sedikit di awal (efek hemodinamik).&quot;, &quot;Benar.&quot;, &quot;Tidak.&quot;, &quot;Justru bisa menaikkan K.&quot;, &quot;Tidak.&quot;], [&quot;Terlalu tinggi.&quot;, &quot;Benar.&quot;, &quot;Memperberat uremia.&quot;, &quot;Berisiko malnutrisi.&quot;, &quot;Lebih cocok pada pasien dialisis.&quot;], [&quot;Itu teknik bilah lurus (Miller).&quot;, &quot;Benar.&quot;, &quot;Salah tempat.&quot;, &quot;Salah tempat.&quot;, &quot;Salah tempat.&quot;], [&quot;Leishmaniasis kulit (L. tropica).&quot;, &quot;Benar.&quot;, &quot;Mukokutan (L. braziliensis).&quot;, &quot;T. cruzi.&quot;, &quot;T. brucei.&quot;], [&quot;Bentuk di dalam sel manusia.&quot;, &quot;Benar.&quot;, &quot;Bentuk berkembang biak di serangga (Trypanosoma).&quot;, &quot;Bentuk infektif Trypanosoma.&quot;, &quot;Trypanosomatidae tidak membentuk kista.&quot;], [&quot;Sleeping sickness di Afrika.&quot;, &quot;Benar.&quot;, &quot;Kala-azar.&quot;, &quot;Espundia.&quot;, &quot;Malaria.&quot;], [&quot;Tanda Romaña, kardiomiopati.&quot;, &quot;Benar.&quot;, &quot;Splenomegali masif.&quot;, &quot;Ulkus kulit.&quot;, &quot;Bukan materi ini.&quot;], [&quot;Kala-azar.&quot;, &quot;Benar.&quot;, &quot;Oriental sore.&quot;, &quot;Espundia.&quot;, &quot;Sleeping sickness.&quot;], [&quot;Untuk Mycobacterium.&quot;, &quot;Benar.&quot;, &quot;Untuk Neisseria.&quot;, &quot;Untuk jamur.&quot;, &quot;Untuk enterobakteri.&quot;], [&quot;Parasit tidak beredar di darah.&quot;, &quot;Benar.&quot;, &quot;Dasar nekrotik sering negatif/terkontaminasi.&quot;, &quot;Tidak relevan.&quot;, &quot;Tidak relevan.&quot;], [&quot;Viseral.&quot;, &quot;Kulit.&quot;, &quot;Benar.&quot;, &quot;Chagas.&quot;, &quot;Sleeping sickness.&quot;], [&quot;Sleeping sickness stadium SSP.&quot;, &quot;Benar.&quot;, &quot;Leishmaniasis.&quot;, &quot;Malaria.&quot;, &quot;Cacing.&quot;]];
+Q.forEach((q,n)=&gt;{q[5]=E[n]});
+Q.forEach((q,n)=&gt;{if(/^(\d|&lt;|Derajat|Ringan|Bukan AKI)/.test(q[2][0]))return;let r=n*9301+49297;const rnd=()=&gt;(r=(r*9301+49297)%233280)/233280;const ix=q[2].map((_,i)=&gt;i);for(let i=4;i&gt;0;i--){const j=Math.floor(rnd()*(i+1));[ix[i],ix[j]]=[ix[j],ix[i]]}q[2]=ix.map(i=&gt;q[2][i]);q[5]=ix.map(i=&gt;q[5][i]);q[3]=ix.indexOf(q[3])});
+const KEY=&quot;multisistem-utap1-v1&quot;;
+let S={topic:-1,order:Q.map((_,i)=&gt;i),i:0,ans:{},wrongOnly:false};
+const $=id=&gt;document.getElementById(id);
+const esc=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&quot;&amp;&quot;:&quot;&amp;amp;&quot;,&quot;&lt;&quot;:&quot;&amp;lt;&quot;,&quot;&gt;&quot;:&quot;&amp;gt;&quot;,&#x27;&quot;&#x27;:&quot;&amp;quot;&quot;,&quot;&#x27;&quot;:&quot;&amp;#39;&quot;}[c]));
+function list(){return S.order.filter(i=&gt;(S.topic&lt;0||Q[i][0]===S.topic)&amp;&amp;(!S.wrongOnly||(S.w||[]).includes(i)))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function stats(){let b=0,s=0;for(const k in S.ans){S.ans[k]===Q[k][3]?b++:s++}$(&quot;sBenar&quot;).textContent=b;$(&quot;sSalah&quot;).textContent=s;$(&quot;sSkor&quot;).textContent=b+s?Math.round(100*b/(b+s))+&quot;%&quot;:&quot;–&quot;;$(&quot;prog&quot;).style.width=(100*(b+s)/Q.length)+&quot;%&quot;}
+function chips(){const c=[-1,...T.map((_,i)=&gt;i)].map(i=&gt;{const n=i&lt;0?Q.length:Q.filter(q=&gt;q[0]===i).length;return `&lt;button type=&quot;button&quot; data-t=&quot;${i}&quot; aria-pressed=&quot;${S.topic===i}&quot;&gt;${esc(i&lt;0?&quot;Semua topik&quot;:T[i])} · ${n}&lt;/button&gt;`}).join(&quot;&quot;);$(&quot;chips&quot;).innerHTML=c}
+function render(){
+ const ls=list();if(S.i&gt;=ls.length)S.i=Math.max(0,ls.length-1);
+ stats();chips();
+ if(!ls.length){$(&quot;card&quot;).innerHTML=`&lt;p class=&quot;empty&quot;&gt;${S.wrongOnly?&quot;Belum ada soal yang salah di topik ini. Mantap!&quot;:&quot;Tidak ada soal.&quot;}&lt;/p&gt;`;$(&quot;dots&quot;).innerHTML=&quot;&quot;;$(&quot;bSalah&quot;).textContent=S.wrongOnly?&quot;Tampilkan semua soal&quot;:&quot;Ulangi yang salah saja&quot;;save();return}
+ const id=ls[S.i],q=Q[id],a=S.ans[id],done=a!==undefined;
+ const opts=q[2].map((o,j)=&gt;{let c=&quot;&quot;;if(done){if(j===q[3])c=&quot;ok&quot;;else if(j===a)c=&quot;no&quot;}return `&lt;li&gt;&lt;button type=&quot;button&quot; data-o=&quot;${j}&quot; class=&quot;${c}&quot; ${done?&quot;disabled&quot;:&quot;&quot;}&gt;&lt;span class=&quot;k&quot;&gt;${L[j]}&lt;/span&gt;&lt;span class=&quot;ot&quot;&gt;&lt;span&gt;${esc(o)}&lt;/span&gt;${done&amp;&amp;q[5]?`&lt;span class=&quot;why&quot;&gt;${/^(Benar|Salah|Kurang|Jawaban|Termasuk|Lebih)/.test(q[5][j])?&quot;&quot;:(j===q[3]?&quot;✓ &quot;:&quot;✗ &quot;)}${esc(q[5][j])}&lt;/span&gt;`:&quot;&quot;}&lt;/span&gt;&lt;/button&gt;&lt;/li&gt;`}).join(&quot;&quot;);
+ const ex=done?`&lt;div class=&quot;ex ${a===q[3]?&quot;&quot;:&quot;bad&quot;}&quot; role=&quot;status&quot;&gt;&lt;h2&gt;${a===q[3]?&quot;Benar.&quot;:&quot;Kurang tepat. Jawaban: &quot;+L[q[3]]+&quot;.&quot;}&lt;/h2&gt;&lt;p&gt;${esc(q[4])}&lt;/p&gt;${q[5]?&#x27;&lt;p class=&quot;hint&quot;&gt;Alasan tiap pilihan ada di bawah masing-masing opsi.&lt;/p&gt;&#x27;:&quot;&quot;}&lt;/div&gt;`:&quot;&quot;;
+ $(&quot;card&quot;).innerHTML=`&lt;div class=&quot;meta&quot;&gt;&lt;span&gt;Soal ${S.i+1} dari ${ls.length}&lt;/span&gt;&lt;span class=&quot;tag&quot;&gt;${esc(T[q[0]])}&lt;/span&gt;&lt;/div&gt;&lt;p class=&quot;q&quot;&gt;${esc(q[1])}&lt;/p&gt;&lt;ul class=&quot;opts&quot;&gt;${opts}&lt;/ul&gt;${ex}&lt;div class=&quot;nav&quot;&gt;&lt;button type=&quot;button&quot; id=&quot;bPrev&quot; ${S.i?&quot;&quot;:&quot;disabled&quot;}&gt;Sebelumnya&lt;/button&gt;&lt;button type=&quot;button&quot; id=&quot;bNext&quot; class=&quot;pri&quot; ${S.i&lt;ls.length-1?&quot;&quot;:&quot;disabled&quot;}&gt;Berikutnya&lt;/button&gt;&lt;/div&gt;`;
+ $(&quot;dots&quot;).innerHTML=ls.map((k,j)=&gt;{const v=S.ans[k];const c=(j===S.i?&quot;cur &quot;:&quot;&quot;)+(v===undefined?&quot;&quot;:v===Q[k][3]?&quot;r&quot;:&quot;w&quot;);return `&lt;button type=&quot;button&quot; data-d=&quot;${j}&quot; class=&quot;${c}&quot; aria-label=&quot;Soal ${j+1}&quot;&gt;${j+1}&lt;/button&gt;`}).join(&quot;&quot;);
+ $(&quot;bSalah&quot;).textContent=S.wrongOnly?&quot;Tampilkan semua soal&quot;:&quot;Ulangi yang salah saja&quot;;
+ save();
+}
+function go(d){const n=list().length;S.i=Math.min(Math.max(0,S.i+d),n-1);render();$(&quot;card&quot;).scrollIntoView({block:&quot;nearest&quot;})}
+document.addEventListener(&quot;click&quot;,e=&gt;{
+ const b=e.target.closest(&quot;button&quot;);if(!b)return;
+ if(b.dataset.t!==undefined){S.topic=+b.dataset.t;S.i=0;render();return}
+ if(b.dataset.o!==undefined){const id=list()[S.i];if(S.ans[id]===undefined){S.ans[id]=+b.dataset.o;render()}return}
+ if(b.dataset.d!==undefined){S.i=+b.dataset.d;render();return}
+ if(b.id===&quot;bPrev&quot;)go(-1);else if(b.id===&quot;bNext&quot;)go(1);
+ else if(b.id===&quot;bSalah&quot;){if(S.wrongOnly){S.wrongOnly=false}else{const w=S.order.filter(i=&gt;(S.topic&lt;0||Q[i][0]===S.topic)&amp;&amp;S.ans[i]!==undefined&amp;&amp;S.ans[i]!==Q[i][3]);w.forEach(i=&gt;delete S.ans[i]);S.w=w;S.wrongOnly=true}S.i=0;render()}
+ else if(b.id===&quot;bAcak&quot;){const o=S.order.slice();for(let i=o.length-1;i&gt;0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}S.order=o;S.i=0;render()}
+ else if(b.id===&quot;bReset&quot;){S={topic:S.topic,order:Q.map((_,i)=&gt;i),i:0,ans:{},wrongOnly:false};render()}
+});
+document.addEventListener(&quot;keydown&quot;,e=&gt;{if(e.target.closest(&quot;input,textarea&quot;))return;if(e.key===&quot;ArrowRight&quot;)go(1);else if(e.key===&quot;ArrowLeft&quot;)go(-1);else{const j=L.indexOf(e.key.toUpperCase());if(j&gt;=0){const id=list()[S.i];if(id!==undefined&amp;&amp;S.ans[id]===undefined){S.ans[id]=j;render()}}}});
+function start(d){if(d&amp;&amp;d.order)S=d;else{try{const v=JSON.parse(localStorage.getItem(KEY));if(v&amp;&amp;v.order&amp;&amp;v.order.length===Q.length)S=v}catch(e){}}render()}
+window.claude?.hot?.snapshot?.(()=&gt;S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+&lt;/script&gt;
+&lt;script&gt;(function(){function p(){try{parent.postMessage({nbU1H:document.documentElement.scrollHeight},&quot;*&quot;)}catch(e){}}if(window.ResizeObserver)new ResizeObserver(p).observe(document.body);addEventListener(&quot;load&quot;,p);setTimeout(p,300)})()&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+ </div>
+</section>
+
 <!-- ===== MATERI PER CPMK ===== -->
 <section class="ch" id="cpmk" style="--c:#cfe3ff" data-t="Materi per CPMK">
- <div class="head"><div><h2>Materi per CPMK</h2><small>34 CPMK Blok Multisistem, dibahas per indikator</small></div></div>
+ <div class="head"><div><h2>Materi per CPMK</h2><small>Bahan UTAP 2 · 34 CPMK Blok Multisistem, dibahas per indikator</small></div></div>
  <div class="body"><div class="full"><p>Bagian ini khusus mengikuti dokumen CPMK: tiap CPMK punya halaman sendiri berisi <b>semua indikatornya</b> dan jawaban yang harus dikuasai, jadi bisa dipakai sebagai daftar periksa sebelum ujian. Bab 1–19 (rangkuman slide) tidak diubah; di tiap halaman ada tautan ke bab terkait.</p>
  <p style="margin-top:8px"><small>Materi yang tidak ada di slide (misalnya eritroderma, antijamur, alat ICU, kaidah fikih, biologi molekuler) disusun dari buku referensi yang tercantum di CPMK. Cocokkan dengan slide dosen bila sudah ada.</small></p>
  <h3 style="margin-top:22px">IKA</h3><div class="map"><div><b><a href="#cp1">CPMK 1</a></b>Demam dengan ruam: campak, CMV, rubela, leptospirosis, sepsis<br><span>Dr. dr. Elsye, SpA</span></div><div><b><a href="#cp2">CPMK 2</a></b>TB pada anak (berbagai organ)<br><span>Dr. dr. Elsye, SpA</span></div><div><b><a href="#cp3">CPMK 3</a></b>HIV pada anak<br><span>Dr. dr. Elsye, SpA</span></div><div><b><a href="#cp4">CPMK 4</a></b>Gagal tumbuh (faltering weight)<br><span>DR. dr. Wan Nedra, SpA</span></div></div>
@@ -3183,6 +3641,7 @@ const K=[["Pasca splenektomi + sepsis fulminan","S. pneumoniae (SHiN), cegah den
 document.getElementById("kilat-rows").innerHTML=K.map(([a,b])=>`<tr><td>${a}</td><td><b>${b}</b></td></tr>`).join("");
 const secs=[...document.querySelectorAll("section.ch")],KEY="nb-multisistem-done";
 const BAB=["syok","lukabakar","ht","aritmia","aki","kad","elektrolit","gi","infeksi","parasit","payudara","tumbuh","ensef","emergensi","antibiotik","dss","hiv","imuno","tbx"];
+const U1=["utap1","u1sk1","u1sk2","u1sk3","u1baca","u1soal"],U1N={utap1:"UTAP 1",u1sk1:"Skenario 1",u1sk2:"Skenario 2",u1sk3:"Skenario 3",u1baca:"Tugas baca",u1soal:"Latihan soal UTAP 1"};
 const CP=["cp1", "cp2", "cp3", "cp4", "cp5", "cp6", "cp7", "cp8", "cp9", "cp10", "cp11", "cp12", "cp13", "cp14", "cp15", "cp16", "cp17", "cp18", "cp19", "cp20", "cp21", "cp22", "cp23", "cp24", "cp25", "cp26", "cp27", "cp28", "cp29", "cp30", "cp31", "cp32", "cp33", "cp34"],CPM={"cp1": "Demam dengan ruam: campak, CMV, rubela, leptospirosis, sepsis", "cp2": "TB pada anak (berbagai organ)", "cp3": "HIV pada anak", "cp4": "Gagal tumbuh (faltering weight)", "cp5": "Syok", "cp6": "Luka bakar", "cp7": "Karsinoma mammae", "cp8": "Antibiotik aminoglikosida, makrolid, tetrasiklin", "cp9": "Obat antiviral dan antiparasit", "cp10": "Obat antijamur sistemik", "cp11": "Leptospirosis: klasifikasi, morfologi, pemeriksaan mikrobiologi, zoonosis", "cp12": "Mycobacterium dan pemeriksaan mikrobiologi TB ekstra paru", "cp13": "Imunodefisiensi dan infeksi oportunistik", "cp14": "Flagelata darah dan jaringan: Leishmania & Trypanosoma", "cp15": "Ensefalopati", "cp16": "Gangguan elektrolit pada sistem saraf", "cp17": "Pemeriksaan biologi molekuler", "cp18": "Patologi payudara (wanita)", "cp19": "Kelainan payudara pria", "cp20": "Eritroderma", "cp21": "Scarlet fever", "cp22": "Kegawatdaruratan dalam Islam", "cp23": "Critical care: penyakit kritis, fisiologi, sepsis", "cp24": "Alat-alat ICU: ventilator, monitor invasif, kalibrasi", "cp25": "Resusitasi pasien kritis & obat-obat kritis", "cp26": "Kegawatdaruratan endokrin", "cp27": "Kegawatdaruratan saluran cerna atas dan bawah", "cp28": "Aritmia dan cardiac arrest", "cp29": "Gagal ginjal akut (AKI)", "cp30": "Krisis hipertensi", "cp31": "Kegawatdaruratan hematoonkologi", "cp32": "Intoksikasi opioid", "cp33": "Infeksi tropik: HIV dewasa dan DSS", "cp34": "TB ekstra paru (dewasa)"};
 const EMO={syok:"🚑",lukabakar:"🔥",ht:"📈",aritmia:"💓",aki:"🫘",kad:"🍬",elektrolit:"⚡",gi:"🧪",infeksi:"🦠",parasit:"🦟",payudara:"🎗️",tumbuh:"👶",ensef:"🧠",emergensi:"🚨",antibiotik:"💊",dss:"🦟",hiv:"🧬",imuno:"🛡️",tbx:"🫁",kilat:"⚡",peta:"👩‍⚕️",soal:"📝"};
 let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
@@ -3203,16 +3662,17 @@ function show(){
  const v=h==="materi"?"materi":(sec&&sec.matches("section.ch"))?"page":"home";
  document.body.dataset.view=v;
  secs.forEach(s=>s.hidden=!(v==="page"&&s.id===h));
- document.querySelectorAll(".tl a").forEach(a=>a.classList.toggle("on",a.dataset.v===(v==="home"?"home":h)||(a.dataset.v==="materi"&&BAB.includes(h))||(a.dataset.v==="cpmk"&&CP.includes(h))));
+ document.querySelectorAll(".tl a").forEach(a=>a.classList.toggle("on",a.dataset.v===(v==="home"?"home":h)||(a.dataset.v==="materi"&&BAB.includes(h))||(a.dataset.v==="cpmk"&&CP.includes(h))||(a.dataset.v==="utap1"&&U1.includes(h))));
  if(v==="page"){
-  const i=BAB.indexOf(h),ci=CP.indexOf(h);let html="";
-  if(ci>=0){const p=CP[ci-1],n=CP[ci+1];html=(p?`<a href="#${p}"><small>← CPMK ${ci}</small><b>${esc(CPM[p])}</b></a>`:`<a href="#cpmk"><small>←</small><b>Daftar CPMK</b></a>`)+(n?`<a class="nx" href="#${n}"><small>CPMK ${ci+2} →</small><b>${esc(CPM[n])}</b></a>`:`<a class="nx" href="#cpmk"><small>Selesai →</small><b>Daftar CPMK</b></a>`);}
+  const i=BAB.indexOf(h),ci=CP.indexOf(h),ui=U1.indexOf(h);let html="";
+  if(ui>=0){const p=U1[ui-1],n=U1[ui+1];html=(p?`<a href="#${p}"><small>←</small><b>${esc(U1N[p])}</b></a>`:`<a href="#home"><small>←</small><b>Halaman utama</b></a>`)+(n?`<a class="nx" href="#${n}"><small>Lanjut →</small><b>${esc(U1N[n])}</b></a>`:`<a class="nx" href="#cpmk"><small>Lanjut UTAP 2 →</small><b>Materi per CPMK</b></a>`);}
+  else if(ci>=0){const p=CP[ci-1],n=CP[ci+1];html=(p?`<a href="#${p}"><small>← CPMK ${ci}</small><b>${esc(CPM[p])}</b></a>`:`<a href="#cpmk"><small>←</small><b>Daftar CPMK</b></a>`)+(n?`<a class="nx" href="#${n}"><small>CPMK ${ci+2} →</small><b>${esc(CPM[n])}</b></a>`:`<a class="nx" href="#cpmk"><small>Selesai →</small><b>Daftar CPMK</b></a>`);}
   else if(i>=0){const p=meta[i-1],n=meta[i+1];
    html=(p?`<a href="#${p.id}"><small>← Bab ${p.i+1}</small><b>${esc(p.short)}</b></a>`:`<a href="#materi"><small>←</small><b>Daftar bab</b></a>`)+(n?`<a class="nx" href="#${n.id}"><small>Bab ${n.i+1} →</small><b>${esc(n.short)}</b></a>`:`<a class="nx" href="#soal"><small>Sudah semua? →</small><b>Latihan soal</b></a>`);
   }else html=`<a href="#home"><small>←</small><b>Halaman utama</b></a>`+(h!=="soal"?`<a class="nx" href="#soal"><small>Lanjut →</small><b>Latihan soal</b></a>`:`<a class="nx" href="#materi"><small>Lanjut →</small><b>Rangkuman materi</b></a>`);
   pager.innerHTML=html;
   const s=byId(h);let cr=s.querySelector(".crumb");if(!cr){cr=document.createElement("div");cr.className="crumb";(s.querySelector(".head > div")||s).prepend(cr)}
-  cr.innerHTML=`<a href="#home">Beranda</a> › `+(ci>=0?`<a href="#cpmk">CPMK</a> › <span>CPMK ${ci+1}</span>`:i>=0?`<a href="#materi">Materi</a> › <span>Bab ${i+1}</span>`:`<span>${esc(s.dataset.t)}</span>`);
+  cr.innerHTML=`<a href="#home">Beranda</a> › `+(ui>0?`<a href="#utap1">UTAP 1</a> › <span>${esc(U1N[h])}</span>`:ci>=0?`<a href="#cpmk">CPMK</a> › <span>CPMK ${ci+1}</span>`:i>=0?`<a href="#materi">Materi</a> › <span>Bab ${i+1}</span>`:`<span>${esc(s.dataset.t)}</span>`);
  }
  document.title=(v==="page"?sec.dataset.t+" · ":v==="materi"?"Materi · ":"")+"Notebook Multisistem";
  window.scrollTo(0,0);requestAnimationFrame(()=>window.scrollTo(0,0));setTimeout(()=>window.scrollTo(0,0),60);
@@ -3221,6 +3681,7 @@ addEventListener("hashchange",show);
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;const h=a.getAttribute("href");e.preventDefault();if(location.hash!==h){try{history.pushState(null,"",h)}catch(x){location.hash=h}}show()});
 addEventListener("popstate",show);show();
 {const g=document.getElementById("arsipf");addEventListener("message",e=>{if(g&&e.source===g.contentWindow&&e.data&&e.data.nbArsipH)g.style.height=(e.data.nbArsipH+4)+"px"})}
+{const f=document.getElementById("u1quizf");addEventListener("message",e=>{if(f&&e.source===f.contentWindow&&e.data&&e.data.nbU1H)f.style.height=(e.data.nbU1H+4)+"px"})}
 {const f=document.getElementById("quizf");addEventListener("message",e=>{if(f&&e.source===f.contentWindow&&e.data&&e.data.nbQuizH)f.style.height=(e.data.nbQuizH+4)+"px"})}
 const lb=document.getElementById("lb"),lbi=document.getElementById("lbi"),lbc=document.getElementById("lbc");
 document.addEventListener("click",e=>{const b=e.target.closest("[data-z]");if(b){const f=b.closest("figure");lbi.src=b.querySelector("img").src;lbi.alt=b.querySelector("img").alt;lbc.textContent=f.querySelector("figcaption").textContent;lb.classList.add("on");document.getElementById("lbx").focus();return}if(e.target===lb||e.target.id==="lbx")lb.classList.remove("on")});
