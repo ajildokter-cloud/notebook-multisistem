@@ -189,12 +189,20 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 .utap b{display:block;font-size:18px;margin:2px 0 4px}
 .utap span span{font-size:14px;opacity:1}
 @media (max-width:640px){.utaps{grid-template-columns:1fr}}
+/* ---- file asli dosen ---- */
+.fls{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-top:8px}
+.fl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 12px;align-items:center;min-height:48px;padding:10px 14px;text-decoration:none;color:var(--ink);background:var(--bg);border:1.5px dashed var(--grid);border-radius:10px;overflow-wrap:anywhere}
+.fl .fe{grid-row:span 2;font-size:24px}
+.fl b{font-size:16px;line-height:1.3}
+.fl small{font-size:13.5px;color:var(--mut)}
+.fl:hover{border-style:solid;border-color:var(--pen)}
+.flb{margin:6px 0 0}.flb a{color:var(--ink);font-weight:700;font-size:15px}
 </style>
 </head>
 <body>
 <div class="top band"><div class="wrap">
  <a href="#home" class="brand"><span>📒</span> Multisistem</a>
- <div class="tl"><a href="#home" data-v="home">🏠 Beranda</a><a href="#materi" data-v="materi">Materi</a><a href="#utap1" data-v="utap1">UTAP 1</a><a href="#cpmk" data-v="cpmk">UTAP 2 · CPMK</a><a href="#soal" data-v="soal">Latihan soal</a><a href="#arsip" data-v="arsip">Soal arsip</a><a href="#kilat" data-v="kilat">Review kilat</a></div>
+ <div class="tl"><a href="#home" data-v="home">🏠 Beranda</a><a href="#materi" data-v="materi">Materi</a><a href="#utap1" data-v="utap1">UTAP 1</a><a href="#cpmk" data-v="cpmk">UTAP 2 · CPMK</a><a href="#file" data-v="file">File dosen</a><a href="#soal" data-v="soal">Latihan soal</a><a href="#arsip" data-v="arsip">Soal arsip</a><a href="#kilat" data-v="kilat">Review kilat</a></div>
 </div></div>
 
 <div id="v-home">
@@ -226,6 +234,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
  <div class="minis">
   <a class="mini" href="#cpmk"><span class="emo">🎯</span><b>Materi per CPMK</b><span>34 CPMK dibahas per indikator, untuk cek kesiapan ujian</span></a>
   <a class="mini" href="#kilat"><span class="emo">⚡</span><b>Review kilat</b><span>Tanda khas → diagnosis, 15 menit sebelum ujian</span></a>
+  <a class="mini" href="#file"><span class="emo">📂</span><b>File dosen</b><span>Buka slide dan handout asli dari dosen</span></a>
   <a class="mini" href="#peta"><span class="emo">👩‍⚕️</span><b>Peta dosen</b><span>Siapa mengajar bab apa</span></a>
  </div>
  <h2 class="hh">Pilih bab</h2>
@@ -241,14 +250,43 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 
 <main class="band"><div class="wrap">
 
+<section class="ch" id="file" style="--c:#b8e6ff" data-t="File dosen">
+ <div class="head"><div><h2>File asli dari dosen</h2><small>32 file, diurutkan per bab</small></div></div>
+ <div class="body">
+  <div class="full"><p>Ketuk nama file untuk membukanya di tab baru lewat Google Drive. Tidak perlu masuk akun. File hanya bisa dilihat dan diunduh, tidak bisa diubah.</p></div>
+  <div class="full"><h3>1. Syok &amp; sepsis</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1Il1KEG9q5b_2mQBSV5Q4GHEUn2X3Ahea/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Syok</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1XjdrppvV19aPoXA3pNjW5WQPlEY4u1h6/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Syok sepsis</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1tDeVCZk1XFD4QcYIjO1bjY2J1QpEfMKX/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout 1 hour bundle sepsis</b><small>dr. Kamal Anas, SpB · Gambar</small></a><a class="fl" href="https://drive.google.com/file/d/1VxAncZFJTFWv-IYy-CK8M80oXK8sjbD7/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout qSOFA dan SOFA</b><small>dr. Kamal Anas, SpB · Gambar</small></a><a class="fl" href="https://drive.google.com/file/d/1EqERwTgYNUfbll8aMYHroqvJkkourGId/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Contoh kasus sepsis</b><small>dr. Kamal Anas, SpB · Gambar</small></a></div><p class="flb"><a href="#syok">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>2. Luka bakar</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1x3Xu7LYNjhCd90ILdcEo7i_SBqT5mkmY/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Luka bakar</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/18iLcweqeFoyU3mtseppgW-wizXfR4fh_/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout luka bakar</b><small>dr. Kamal Anas, SpB · Gambar</small></a></div><p class="flb"><a href="#lukabakar">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>3. Krisis hipertensi</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1hO5HWdTV8WEwdxbUYHSA9sZ1r90AmC8j/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Krisis hipertensi</b><small>dr. Vidhia Umami, SpPD-KGH · PDF</small></a></div><p class="flb"><a href="#ht">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>4. Aritmia</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1k8PRUFNChghanFV4g1n4-H9UjaB0oklu/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Aritmia</b><small>dr. M. Gibran Fauzi Harmani, SpJP · PDF</small></a></div><p class="flb"><a href="#aritmia">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>5. AKI</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1UJgrJDYEiNZcSxtN__gOSDBrmfCp7s7o/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>AKI</b><small>dr. Linda Armelia · PDF</small></a></div><p class="flb"><a href="#aki">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>6. KAD, SHH &amp; krisis tiroid</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1UAY55p2iJLNvT89mezG2Dlbdzo2Q8Li4/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📊</span><b>KAD, SHH, dan krisis tiroid</b><small>Andi Alfian · PowerPoint</small></a></div><p class="flb"><a href="#kad">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>7. Elektrolit &amp; sindrom lisis tumor</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/18k2Nc2EX_irX4ZGdEddeW3b18YadrJLR/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Elektrolit pada saraf</b><small>dr. Suryo Bantolo · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1phCzt5criUTt2e_5XY-ZJG6XxwQ6H-xe/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Sindrom lisis tumor</b><small>dr. Faizal Drissa Hasibuan · PDF</small></a></div><p class="flb"><a href="#elektrolit">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>8. Perdarahan saluran cerna &amp; keracunan</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/171ksZYluVmI0ADzbP4RD5TCYD5mdcWLg/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Keracunan insektisida</b><small>dr. Faizal Drissa Hasibuan · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1g_XOeIYlC-jEGd1gMUiMFmeoOdsfnQbL/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Perdarahan saluran cerna</b><small>Nama dosen tidak tertulis · PDF</small></a></div><p class="flb"><a href="#gi">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>9. Infeksi anak, scarlet &amp; TB ekstra paru</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1-lsu3CFIIVV4JT41yRlnJGMatASYmIzi/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Infeksi multisistem anak</b><small>Dr. dr. Elsye Souvriyanti, SpA · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1Pkb-kDM96_6w2WeSEQ4yYHZczLSWtLcZ/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Demam scarlet</b><small>Dr. dr. Nenden L.S. · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1bPtbm2iQTMYApmdlyiiy0iHtXfOYK4vD/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru</b><small>Deva Bachtiar · PDF</small></a></div><p class="flb"><a href="#infeksi">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>10. Parasit, antiparasit &amp; antivirus</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1lyri_1FGykqDrFiVY9r5j_A8mFZS2nRo/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Obat antiparasit</b><small>Dr. dr. Wening Sari · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1kKaoeKC1582p_auPC2_PKq4B3Axt3tW1/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Obat antivirus</b><small>Dr. dr. Wening Sari · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1H16T--TBVauJVY_gzKK5TieltYIoyH74/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Leishmania dan Trypanosoma</b><small>dr. Pangisti Dwi Ananingsih · PDF</small></a></div><p class="flb"><a href="#parasit">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>11. Payudara &amp; karsinoma tiroid</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1RDpbnZN0NcdRJKLb9KWLUHUhDZchN0lt/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Kanker payudara dan karsinoma tiroid</b><small>dr. Afrimal Syafarudin, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/15Y9ges--xrCANn0zcOpBdwVxjvU1HPpm/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Patologi payudara</b><small>dr. Silpi Hamidiyah · PDF</small></a></div><p class="flb"><a href="#payudara">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>12. Gagal tumbuh (faltering weight)</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/10n4fA4B-U4pEfnj3Yzu9n8IcRcJ4If0c/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📊</span><b>Gagal tumbuh pada anak</b><small>DR. dr. Wan Nedra, SpA · PowerPoint</small></a></div><p class="flb"><a href="#tumbuh">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>13. Ensefalopati</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1cqDYfw_XWMRKMolJGmiOCcaRjxXgczzq/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Ensefalopati</b><small>Nama dosen tidak tertulis · PDF</small></a></div><p class="flb"><a href="#ensef">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>14. Prinsip emergensi &amp; pasien tidak stabil</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/13OFziK8rU3im5YHo6QRAFEtd-grg-O_K/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Prinsip emergensi</b><small>Dr. Rizky Ramadhana · PDF</small></a></div><p class="flb"><a href="#emergensi">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>15. Antibiotik: makrolid, aminoglikosida, tetrasiklin</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1hERhR2ipX44mbvx8VGkUcstKAWBP7ISb/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Makrolid, aminoglikosida, tetrasiklin</b><small>Dharma Permana, Apt, PhD · PDF</small></a></div><p class="flb"><a href="#antibiotik">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>16. DBD &amp; dengue shock syndrome (DSS)</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1TXHyOkteDsKvsR3BXetYom_Wjk3rE30w/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>DBD dan DSS (foto slide)</b><small>Nama dosen tidak tertulis · PDF</small></a></div><p class="flb"><a href="#dss">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>17. HIV/AIDS</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1YKK3ahKbdWgsJ5ccC7aliJ16jXbjb6M7/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>HIV/AIDS (foto slide)</b><small>Nama dosen tidak tertulis · PDF</small></a></div><p class="flb"><a href="#hiv">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>18. Infeksi pada host imunokompromais</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1WhW4JY8MdIpDMu8aimcCpgwgPmLqIoi8/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Infeksi pada host imunokompromais</b><small>Riyani Wikaningrum · Intan Farida Yasmin · PDF</small></a></div><p class="flb"><a href="#imuno">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>19. TB ekstra paru (EPTB)</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1bPtbm2iQTMYApmdlyiiy0iHtXfOYK4vD/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru</b><small>Deva Bachtiar · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1d4Hagmr5mVPjeIR_d8vM0qBkfMv-t9qB/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru (mikrobiologi)</b><small>Riyani Wikaningrum · Intan Farida Yasmin · PDF</small></a></div><p class="flb"><a href="#tbx">Baca rangkumannya →</a></p></div>
+  <div class="full"><h3>20. Eritroderma</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1NorCrDPiWSJBH2TmGOXHk6MAuuTIWI92/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Eritroderma</b><small>dr. Sofa Inayatullah, SpDVE · PDF</small></a></div><p class="flb"><a href="#eritro">Baca rangkumannya →</a></p></div>
+  <div class="full"><p class="src">Bab 21 (antijamur), Bab 22 (biologi molekuler), dan Bab 23 (kegawatdaruratan dalam Islam) belum punya file dari dosen. Wajah, nama, dan data pasien di satu slide Kanker payudara dan satu slide Sindrom lisis tumor ditutup demi privasi pasien. DBD dan HIV dikecilkan ukurannya supaya cepat dibuka.</p></div>
+ </div>
+</section>
+
 <section class="ch" id="peta" style="--c:#e4deff" data-t="Peta dosen">
  <div class="head"><div><h2>Peta materi: siapa mengajar apa</h2><small>23 materi dari folder PPT › Multisistem, dikelompokkan ke 19 bab</small></div></div>
- <div class="body"><div class="full"><p>Pakai halaman ini untuk tahu bab mana yang berasal dari dosen siapa, supaya gampang dicocokkan dengan slide aslinya. Ketuk nama bab untuk langsung membukanya.</p><div class="map"><div><b>dr. Kamal Anas, SpB</b>Syok, Syok Sepsis, Luka Bakar + 4 foto handout<br><span>→ <a href="#syok">Bab 1–2</a></span></div><div><b>dr. Vidhia Umami, SpPD-KGH</b>Krisis Hipertensi<br><span>→ <a href="#ht">Bab 3</a></span></div><div><b>dr. M. Gibran Fauzi Harmani, SpJP</b>Aritmia, gangguan konduksi, pacemaker<br><span>→ <a href="#aritmia">Bab 4</a></span></div><div><b>dr. Linda Armelia (IPD)</b>Acute Kidney Injury<br><span>→ <a href="#aki">Bab 5</a></span></div><div><b>Andi Alfian</b>KAD/SHH, thyroid storm, koma miksedema<br><span>→ <a href="#kad">Bab 6</a></span></div><div><b>dr. Suryo Bantolo (Saraf)</b>Gangguan elektrolit pada sistem saraf<br><span>→ <a href="#elektrolit">Bab 7</a></span></div><div><b>dr. Faizal Drissa Hasibuan, SpPD-KHOM</b>Sindrom lisis tumor · Keracunan insektisida<br><span>→ <a href="#elektrolit">Bab 7 &amp; 8</a></span></div><div><b>Blok emergensi (nama dosen tidak tertulis)</b>Perdarahan saluran cerna<br><span>→ <a href="#gi">Bab 8</a></span></div><div><b>Dr. dr. Elsye Souvriyanti, SpA</b>Infeksi multisistem anak (ditandai “hafalkan!!”)<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Dr. dr. Nenden L.S., SpDVE</b>Demam scarlet<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Deva Bachtiar</b>TB ekstra paru<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Dr. dr. Wening Sari</b>Obat antiparasit, antivirus, ebook Bab 11<br><span>→ <a href="#parasit">Bab 10</a></span></div><div><b>Pangisti Dwi Ananingsih</b>Leishmania &amp; Trypanosoma<br><span>→ <a href="#parasit">Bab 10</a></span></div><div><b>dr. Afrimal Syafarudin (Bedah Onkologi)</b>Kanker payudara + karsinoma tiroid<br><span>→ <a href="#payudara">Bab 11</a></span></div><div><b>dr. Silpi Hamidiyah, SpPA</b>Patologi payudara<br><span>→ <a href="#payudara">Bab 11</a></span></div><div><b>DR. dr. Wan Nedra, SpA</b>Gagal tumbuh pada anak<br><span>→ <a href="#tumbuh">Bab 12</a></span></div><div><b>Materi konsep (dosen tidak tertulis)</b>Ensefalopati: neuroproteksi multi-target<br><span>→ <a href="#ensef">Bab 13</a></span></div><div><b>Dr. Rizky Ramadhana</b>Emergency basic principle, anestesi pasien tidak stabil, fisiologi respirasi<br><span>→ <a href="#emergensi">Bab 14</a></span></div><div><b>Dharma Permana, Apt, PhD</b>Makrolid, aminoglikosida, tetrasiklin<br><span>→ <a href="#antibiotik">Bab 15</a></span></div><div><b>Slide kuliah DSS</b>Virus dengue, patogenesis, ADE, klasifikasi WHO, protokol cairan<br><span>→ <a href="#dss">Bab 16</a></span></div><div><b>Slide kuliah HIV</b>Siklus hidup, stadium WHO, tes 3 langkah, ARV<br><span>→ <a href="#hiv">Bab 17</a></span></div><div><b>Riyani Wikaningrum · Intan Farida Yasmin</b>Infeksi pada host imunokompromais, TB ekstra paru (Mikrobiologi)<br><span>→ <a href="#imuno">Bab 18</a> · <a href="#tbx">Bab 19</a></span></div></div></div></div>
+ <div class="body"><div class="full"><p>Pakai halaman ini untuk tahu bab mana yang berasal dari dosen siapa, supaya gampang dicocokkan dengan slide aslinya. Ketuk nama bab untuk langsung membukanya. Slide aslinya ada di <a href="#file">File dosen</a>.</p><div class="map"><div><b>dr. Kamal Anas, SpB</b>Syok, Syok Sepsis, Luka Bakar + 4 foto handout<br><span>→ <a href="#syok">Bab 1–2</a></span></div><div><b>dr. Vidhia Umami, SpPD-KGH</b>Krisis Hipertensi<br><span>→ <a href="#ht">Bab 3</a></span></div><div><b>dr. M. Gibran Fauzi Harmani, SpJP</b>Aritmia, gangguan konduksi, pacemaker<br><span>→ <a href="#aritmia">Bab 4</a></span></div><div><b>dr. Linda Armelia (IPD)</b>Acute Kidney Injury<br><span>→ <a href="#aki">Bab 5</a></span></div><div><b>Andi Alfian</b>KAD/SHH, thyroid storm, koma miksedema<br><span>→ <a href="#kad">Bab 6</a></span></div><div><b>dr. Suryo Bantolo (Saraf)</b>Gangguan elektrolit pada sistem saraf<br><span>→ <a href="#elektrolit">Bab 7</a></span></div><div><b>dr. Faizal Drissa Hasibuan, SpPD-KHOM</b>Sindrom lisis tumor · Keracunan insektisida<br><span>→ <a href="#elektrolit">Bab 7 &amp; 8</a></span></div><div><b>Blok emergensi (nama dosen tidak tertulis)</b>Perdarahan saluran cerna<br><span>→ <a href="#gi">Bab 8</a></span></div><div><b>Dr. dr. Elsye Souvriyanti, SpA</b>Infeksi multisistem anak (ditandai “hafalkan!!”)<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Dr. dr. Nenden L.S., SpDVE</b>Demam scarlet<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Deva Bachtiar</b>TB ekstra paru<br><span>→ <a href="#infeksi">Bab 9</a></span></div><div><b>Dr. dr. Wening Sari</b>Obat antiparasit, antivirus, ebook Bab 11<br><span>→ <a href="#parasit">Bab 10</a></span></div><div><b>Pangisti Dwi Ananingsih</b>Leishmania &amp; Trypanosoma<br><span>→ <a href="#parasit">Bab 10</a></span></div><div><b>dr. Afrimal Syafarudin (Bedah Onkologi)</b>Kanker payudara + karsinoma tiroid<br><span>→ <a href="#payudara">Bab 11</a></span></div><div><b>dr. Silpi Hamidiyah, SpPA</b>Patologi payudara<br><span>→ <a href="#payudara">Bab 11</a></span></div><div><b>DR. dr. Wan Nedra, SpA</b>Gagal tumbuh pada anak<br><span>→ <a href="#tumbuh">Bab 12</a></span></div><div><b>Materi konsep (dosen tidak tertulis)</b>Ensefalopati: neuroproteksi multi-target<br><span>→ <a href="#ensef">Bab 13</a></span></div><div><b>Dr. Rizky Ramadhana</b>Emergency basic principle, anestesi pasien tidak stabil, fisiologi respirasi<br><span>→ <a href="#emergensi">Bab 14</a></span></div><div><b>Dharma Permana, Apt, PhD</b>Makrolid, aminoglikosida, tetrasiklin<br><span>→ <a href="#antibiotik">Bab 15</a></span></div><div><b>Slide kuliah DSS</b>Virus dengue, patogenesis, ADE, klasifikasi WHO, protokol cairan<br><span>→ <a href="#dss">Bab 16</a></span></div><div><b>Slide kuliah HIV</b>Siklus hidup, stadium WHO, tes 3 langkah, ARV<br><span>→ <a href="#hiv">Bab 17</a></span></div><div><b>Riyani Wikaningrum · Intan Farida Yasmin</b>Infeksi pada host imunokompromais, TB ekstra paru (Mikrobiologi)<br><span>→ <a href="#imuno">Bab 18</a> · <a href="#tbx">Bab 19</a></span></div></div></div></div>
 </section>
 
 <section class="ch" id="syok" style="--c:#ffc2d4" data-t="Syok & sepsis">
  <div class="head"><div><h2>1. Syok &amp; sepsis</h2><span class="who">Materi: dr. Kamal Anas, SpB</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1Il1KEG9q5b_2mQBSV5Q4GHEUn2X3Ahea/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Syok</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1XjdrppvV19aPoXA3pNjW5WQPlEY4u1h6/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Syok sepsis</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1tDeVCZk1XFD4QcYIjO1bjY2J1QpEfMKX/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout 1 hour bundle sepsis</b><small>dr. Kamal Anas, SpB · Gambar</small></a><a class="fl" href="https://drive.google.com/file/d/1VxAncZFJTFWv-IYy-CK8M80oXK8sjbD7/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout qSOFA dan SOFA</b><small>dr. Kamal Anas, SpB · Gambar</small></a><a class="fl" href="https://drive.google.com/file/d/1EqERwTgYNUfbll8aMYHroqvJkkourGId/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Contoh kasus sepsis</b><small>dr. Kamal Anas, SpB · Gambar</small></a></div></div>
   <div>
    <h3>Syok = perfusi jaringan tidak cukup</h3>
    <ul>
@@ -343,6 +381,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="lukabakar" style="--c:#ffd8a8" data-t="Luka bakar">
  <div class="head"><div><h2>2. Luka bakar</h2><span class="who">Materi: dr. Kamal Anas, SpB</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1x3Xu7LYNjhCd90ILdcEo7i_SBqT5mkmY/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Luka bakar</b><small>dr. Kamal Anas, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/18iLcweqeFoyU3mtseppgW-wizXfR4fh_/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">🖼️</span><b>Handout luka bakar</b><small>dr. Kamal Anas, SpB · Gambar</small></a></div></div>
   <div>
    <h3>Derajat (lihat bulanya!)</h3>
    <ul>
@@ -419,6 +458,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="ht" style="--c:#ffb3b3" data-t="Krisis hipertensi">
  <div class="head"><div><h2>3. Krisis hipertensi</h2><span class="who">Materi: dr. Vidhia Umami, SpPD-KGH</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1hO5HWdTV8WEwdxbUYHSA9sZ1r90AmC8j/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Krisis hipertensi</b><small>dr. Vidhia Umami, SpPD-KGH · PDF</small></a></div></div>
   <div>
    <h3>Emergensi vs urgensi</h3>
    <ul>
@@ -506,6 +546,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="aritmia" style="--c:#cfe3ff" data-t="Aritmia">
  <div class="head"><div><h2>4. Aritmia</h2><span class="who">Materi: dr. M. Gibran F. Harmani, SpJP</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1k8PRUFNChghanFV4g1n4-H9UjaB0oklu/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Aritmia</b><small>dr. M. Gibran Fauzi Harmani, SpJP · PDF</small></a></div></div>
   <div>
    <h3>Takikardi dengan nadi</h3>
    <ul>
@@ -595,6 +636,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="aki" style="--c:#bff0dc" data-t="AKI">
  <div class="head"><div><h2>5. AKI</h2><span class="who">Materi: dr. Linda Armelia</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1UJgrJDYEiNZcSxtN__gOSDBrmfCp7s7o/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>AKI</b><small>dr. Linda Armelia · PDF</small></a></div></div>
   <div>
    <h3>Diagnosis KDIGO (salah satu)</h3>
    <div class="steps"><span>SCr +0,3 dalam 48 jam</span><span>SCr ≥1,5× dalam 7 hari</span><span>Urin &lt;0,5 ml/kg/jam ≥6 jam</span></div>
@@ -671,6 +713,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="kad" style="--c:#e4deff" data-t="KAD & tiroid">
  <div class="head"><div><h2>6. KAD, SHH &amp; krisis tiroid</h2><span class="who">Materi: Andi Alfian</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1UAY55p2iJLNvT89mezG2Dlbdzo2Q8Li4/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📊</span><b>KAD, SHH, dan krisis tiroid</b><small>Andi Alfian · PowerPoint</small></a></div></div>
   <div>
    <div class="tbl"><table class="stack"><thead><tr><th></th><th>KAD</th><th>SHH</th></tr></thead><tbody>
     <tr><td>GD</td><td>&gt;250</td><td>&gt;600</td></tr>
@@ -745,6 +788,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="elektrolit" style="--c:#ffe45c" data-t="Elektrolit & TLS">
  <div class="head"><div><h2>7. Elektrolit &amp; sindrom lisis tumor</h2><span class="who">Materi: dr. Suryo Bantolo · dr. Faizal D. Hasibuan</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/18k2Nc2EX_irX4ZGdEddeW3b18YadrJLR/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Elektrolit pada saraf</b><small>dr. Suryo Bantolo · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1phCzt5criUTt2e_5XY-ZJG6XxwQ6H-xe/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Sindrom lisis tumor</b><small>dr. Faizal Drissa Hasibuan · PDF</small></a></div></div>
   <div class="tbl full"><table class="stack"><thead><tr><th>Kelainan</th><th>Tanda kunci</th><th>Terapi kunci</th></tr></thead><tbody>
    <tr><td>Hiponatremia &lt;135</td><td>kejang, muntah; SIADH euvolemik vs CSW hipovolemik</td><td>NaCl 3% 2 ml/kg; kronik naik <mark>≤8–10/24 jam</mark> (cegah ODS)</td></tr>
    <tr><td>Hiperkalemia &gt;5,5</td><td><mark>T runcing</mark>, QRS lebar, sine wave</td><td><b>Ca glukonas 10% dulu</b> → insulin + dekstrosa, salbutamol → buang K</td></tr>
@@ -820,6 +864,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="gi" style="--c:#ffd8a8" data-t="GI bleed & racun">
  <div class="head"><div><h2>8. Perdarahan saluran cerna &amp; keracunan</h2><span class="who">Materi: Blok emergensi · dr. Faizal D. Hasibuan</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/171ksZYluVmI0ADzbP4RD5TCYD5mdcWLg/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Keracunan insektisida</b><small>dr. Faizal Drissa Hasibuan · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1g_XOeIYlC-jEGd1gMUiMFmeoOdsfnQbL/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Perdarahan saluran cerna</b><small>Nama dosen tidak tertulis · PDF</small></a></div></div>
   <div>
    <h3>GI bleeding</h3>
    <ul>
@@ -916,6 +961,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="infeksi" style="--c:#ffc2d4" data-t="Infeksi anak & TB">
  <div class="head"><div><h2>9. Infeksi anak, scarlet &amp; TB ekstra paru</h2><span class="who">Materi: Dr. dr. Elsye S. · Dr. dr. Nenden L.S. · Deva Bachtiar</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1-lsu3CFIIVV4JT41yRlnJGMatASYmIzi/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Infeksi multisistem anak</b><small>Dr. dr. Elsye Souvriyanti, SpA · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1Pkb-kDM96_6w2WeSEQ4yYHZczLSWtLcZ/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Demam scarlet</b><small>Dr. dr. Nenden L.S. · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1bPtbm2iQTMYApmdlyiiy0iHtXfOYK4vD/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru</b><small>Deva Bachtiar · PDF</small></a></div></div>
   <div>
    <h3>Morbili</h3>
    <ul>
@@ -1020,6 +1066,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="parasit" style="--c:#bff0dc" data-t="Parasit & obat">
  <div class="head"><div><h2>10. Parasit, antiparasit &amp; antivirus</h2><span class="who">Materi: Dr. dr. Wening Sari · Pangisti D. Ananingsih</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1lyri_1FGykqDrFiVY9r5j_A8mFZS2nRo/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Obat antiparasit</b><small>Dr. dr. Wening Sari · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1kKaoeKC1582p_auPC2_PKq4B3Axt3tW1/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Obat antivirus</b><small>Dr. dr. Wening Sari · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1H16T--TBVauJVY_gzKK5TieltYIoyH74/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Leishmania dan Trypanosoma</b><small>dr. Pangisti Dwi Ananingsih · PDF</small></a></div></div>
   <div>
    <h3>Malaria (pedoman nasional)</h3>
    <ul>
@@ -1143,6 +1190,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="payudara" style="--c:#e4deff" data-t="Payudara & tiroid">
  <div class="head"><div><h2>11. Payudara &amp; karsinoma tiroid</h2><span class="who">Materi: dr. Afrimal Syafarudin · dr. Silpi Hamidiyah</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1RDpbnZN0NcdRJKLb9KWLUHUhDZchN0lt/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Kanker payudara dan karsinoma tiroid</b><small>dr. Afrimal Syafarudin, SpB · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/15Y9ges--xrCANn0zcOpBdwVxjvU1HPpm/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Patologi payudara</b><small>dr. Silpi Hamidiyah · PDF</small></a></div></div>
   <div>
    <h3>Klinik</h3>
    <ul>
@@ -1242,6 +1290,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="tumbuh" style="--c:#ffe45c" data-t="Gagal tumbuh">
  <div class="head"><div><h2>12. Gagal tumbuh (faltering weight)</h2><span class="who">Materi: DR. dr. Wan Nedra, SpA</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/10n4fA4B-U4pEfnj3Yzu9n8IcRcJ4If0c/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📊</span><b>Gagal tumbuh pada anak</b><small>DR. dr. Wan Nedra, SpA · PowerPoint</small></a></div></div>
   <div>
    <h3>Kriteria AAP 2026 (cukup satu)</h3>
    <ul>
@@ -1326,6 +1375,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="ensef" style="--c:#bff0dc" data-t="Ensefalopati">
  <div class="head"><div><h2>13. Ensefalopati</h2><span class="who">Materi: materi konsep, dosen tidak tertulis</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1cqDYfw_XWMRKMolJGmiOCcaRjxXgczzq/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Ensefalopati</b><small>Nama dosen tidak tertulis · PDF</small></a></div></div>
   <div>
    <h3>Inti konsepnya</h3>
    <ul>
@@ -1370,6 +1420,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="emergensi" style="--c:#ffc2d4" data-t="Prinsip emergensi">
  <div class="head"><div><h2>14. Prinsip emergensi &amp; pasien tidak stabil</h2><span class="who">Materi: Dr. Rizky Ramadhana</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/13OFziK8rU3im5YHo6QRAFEtd-grg-O_K/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Prinsip emergensi</b><small>Dr. Rizky Ramadhana · PDF</small></a></div></div>
   <div>
    <h3>Pasien tidak stabil</h3>
    <ul>
@@ -1438,6 +1489,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="antibiotik" style="--c:#cfe3ff" data-t="Makrolid, aminoglikosida, tetrasiklin">
  <div class="head"><div><h2>15. Antibiotik: makrolid, aminoglikosida, tetrasiklin</h2><span class="who">Materi: Dharma Permana, Apt, PhD</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1hERhR2ipX44mbvx8VGkUcstKAWBP7ISb/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Makrolid, aminoglikosida, tetrasiklin</b><small>Dharma Permana, Apt, PhD · PDF</small></a></div></div>
   <div class="tbl full"><table class="stack"><thead><tr><th></th><th>Makrolid</th><th>Aminoglikosida</th><th>Tetrasiklin</th></tr></thead><tbody>
    <tr><td><b>Target ribosom</b></td><td><mark>50S</mark></td><td><mark class="p">30S</mark></td><td><mark class="p">30S</mark></td></tr>
    <tr><td><b>Sifat</b></td><td>Bakteriostatik/bakterisid, oral</td><td>Bakterisid, <b>tidak diserap oral</b> (IV/IM)</td><td>Bakteriostatik, spektrum luas</td></tr>
@@ -1506,6 +1558,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="dss" style="--c:#ffd8a8" data-t="DBD & dengue shock syndrome">
  <div class="head"><div><h2>16. DBD &amp; dengue shock syndrome (DSS)</h2><span class="who">Materi: slide kuliah DSS</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1TXHyOkteDsKvsR3BXetYom_Wjk3rE30w/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>DBD dan DSS (foto slide)</b><small>Nama dosen tidak tertulis · PDF</small></a></div></div>
   <div>
    <h3>Virus dengue (DENV)</h3>
    <ul>
@@ -1618,6 +1671,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="hiv" style="--c:#e4deff" data-t="HIV/AIDS">
  <div class="head"><div><h2>17. HIV/AIDS</h2><span class="who">Materi: slide kuliah HIV</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1YKK3ahKbdWgsJ5ccC7aliJ16jXbjb6M7/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>HIV/AIDS (foto slide)</b><small>Nama dosen tidak tertulis · PDF</small></a></div></div>
   <div>
    <h3>Virusnya</h3>
    <ul>
@@ -1745,6 +1799,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="imuno" style="--c:#bff0dc" data-t="Infeksi pada imunokompromais">
  <div class="head"><div><h2>18. Infeksi pada host imunokompromais</h2><span class="who">Materi: Riyani Wikaningrum · Intan Farida Yasmin (Mikrobiologi)</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1WhW4JY8MdIpDMu8aimcCpgwgPmLqIoi8/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Infeksi pada host imunokompromais</b><small>Riyani Wikaningrum · Intan Farida Yasmin · PDF</small></a></div></div>
   <div>
    <h3>Konsep dasar</h3>
    <ul>
@@ -1890,6 +1945,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="tbx" style="--c:#ffe45c" data-t="TB ekstra paru">
  <div class="head"><div><h2>19. TB ekstra paru (EPTB)</h2><span class="who">Materi: Riyani Wikaningrum · Intan Farida Yasmin (Mikrobiologi)</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1bPtbm2iQTMYApmdlyiiy0iHtXfOYK4vD/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru</b><small>Deva Bachtiar · PDF</small></a><a class="fl" href="https://drive.google.com/file/d/1d4Hagmr5mVPjeIR_d8vM0qBkfMv-t9qB/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>TB ekstra paru (mikrobiologi)</b><small>Riyani Wikaningrum · Intan Farida Yasmin · PDF</small></a></div></div>
   <div>
    <h3>Definisi &amp; besaran masalah</h3>
    <ul>
@@ -1979,6 +2035,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="eritro" style="--c:#ffb8a8" data-t="Eritroderma">
  <div class="head"><div><h2>20. Eritroderma</h2><span class="who">Materi: dr. Sofa Inayatullah, SpDVE</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1NorCrDPiWSJBH2TmGOXHk6MAuuTIWI92/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Eritroderma</b><small>dr. Sofa Inayatullah, SpDVE · PDF</small></a></div></div>
   <div class="full"><p>Rangkuman dari slide kuliah Eritroderma. Versi per indikator CPMK ada di <a href="#cp20">CPMK 20</a>.</p><p style="margin-top:6px"><small>Disesuaikan dengan slide kuliah dr. Sofa (sumber slide: Fitzpatrick's Dermatology bab 23 <i>Exfoliative dermatitis</i> dan Djuanda). Kuliah 1×50' · Asesmen: ujian tulis MCQ</small></p></div>
   <div class="tbl full"><table class="stack"><thead><tr><th style="width:28%">Topik</th><th>Isi slide</th></tr></thead><tbody>
    <tr><td><b>Mendefinisikan eritroderma</b></td><td>Eritroderma = <mark>eritema universalis (90–100%)</mark>, biasanya disertai skuama. <b>Eritema mutlak ada, skuama tidak harus ada.</b> <b>Praeritroderma</b> = luas permukaan tubuh (LPT) 50–90%.</td></tr>
@@ -2488,6 +2545,7 @@ ol.steps{display:block;counter-reset:st;list-style:none;padding-left:0!important
 <section class="ch" id="u1baca" style="--c:#bff0dc" data-t="UTAP 1 · Tugas baca: Leishmania &amp; Trypanosoma">
  <div class="head"><div><h2>Tugas baca: Leishmania &amp; Trypanosoma</h2><span class="who">UTAP 1 · Parasitologi · dr. Pangisti Dwi Ananingsih</span></div><label class="chk"><input type="checkbox"> sudah hafal</label></div>
  <div class="body">
+  <div class="full"><h3>📂 File asli dari dosen</h3><div class="fls"><a class="fl" href="https://drive.google.com/file/d/1H16T--TBVauJVY_gzKK5TieltYIoyH74/view" target="_blank" rel="noopener"><span class="fe" aria-hidden="true">📄</span><b>Leishmania dan Trypanosoma</b><small>dr. Pangisti Dwi Ananingsih · PDF</small></a></div></div>
   <div class="full"><p>Ringkasan khusus tugas baca dr. Pangisti. Versi lengkap dengan gambar slide ada di <a href="#parasit"><b>Bab 10</b></a> (bagian Leishmania-Trypanosoma) dan <a href="#cp14"><b>CPMK 14</b></a>.</p></div>
   <div>
    <h3>Dasar: famili Trypanosomatidae</h3>
